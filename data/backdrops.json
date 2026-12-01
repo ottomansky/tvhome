@@ -1,6 +1,6 @@
 {
  "source": "TMDB trending this week, streaming data by JustWatch. This product uses the TMDB API but is not endorsed or certified by TMDB.",
- "updated": "2026-11-30T15:30Z",
+ "updated": "2026-12-01T22:41Z",
  "items": [
   {
    "title": "Avengers: Doomsday",
@@ -20,6 +20,21 @@
    "status": "V kinech od 17. prosince"
   },
   {
+   "title": "Velrybí pád",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/dUzzwJpX4Fiet2QJy5P1TxpW1Qa.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Po smrti svého otce (Josh Brolin) se Jay Gardiner (Austin Abrams) vydává potápět u pobřeží střední Kalifornie, aby našel jeho ostatky. Místo toho jej však spolkne obrovský vorvaň. Uvězněný v jeho břiše, s kyslíkem sotva na hodinu, Jay postupně zjišťuje, že právě zkušenosti a lekce, které mu otec předal, mohou být klíčem k jeho záchraně.",
+   "genres": [
+    "Thriller"
+   ],
+   "providers": [],
+   "rating": 6.8,
+   "length": "1 h 46 min"
+  },
+  {
    "title": "Blade Runner 2099",
    "year": "2026",
    "kind": "tv",
@@ -34,7 +49,7 @@
    "providers": [
     "Amazon Prime Video"
    ],
-   "rating": 6.1,
+   "rating": 6.2,
    "length": "1 řada",
    "status": "Na Amazon Prime Video"
   },
@@ -60,7 +75,7 @@
    "title": "Street Fighter",
    "year": "2026",
    "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/9vNW8ysMKIbefbEQOFEZIKpMqwZ.jpg",
+   "src": "https://image.tmdb.org/t/p/original/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
    "width": 3840,
    "height": 2160,
    "overview": "Bývalá legenda bojových umění Ken Mastersprávě na vlastní kůži poznává, že světská sláva je fakt jen polní sláva, protože po letech vítězství, obdivu, bohatství, chlastu a holek, mu zbyl už jen ten chlast. Když mu tedy lehce záhadná Chun-Li nabídne, aby se zúčastnil připravovaného celosvětového turnaje těch největších ranařů, zatáhne rostoucí panděro a bez ohledu na možné důsledky s účastí souhlasí. Absence formy nebude jediným problémem, se kterým se bude Ken potýkat. Turnaje se totiž zúčastní i Ryu, jeho bývalý pokrevní bratr, se kterým se kdysi rozhádal. A to pořád není ta hlavní špatná zpráva. Organizátorovi turnaje nejde o ty nejkvalitnější sportovní výkony a korunovaci nejlepšího bojovníka, ale chce realizovat děsivě ďábelský plán, jenž mu při souhře okolností pomůže ovládnout celý svět. Před Kenem tak leží pořádná výzva a jestli v ní neuspěje, bude to pro všechny znamenat GAME OVER.",
@@ -69,7 +84,7 @@
     "Fantasy"
    ],
    "providers": [],
-   "rating": 6.5,
+   "rating": 6.4,
    "length": "2 h 0 min"
   },
   {
@@ -89,6 +104,58 @@
    "status": "V kinech od 17. prosince"
   },
   {
+   "title": "Spider-Man: Zbrusu nový den",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Peter Parker dnes žije osamělý život. Jeho oběť pro záchranu multivesmíru jej vymazala z paměti a srdcí nejbližších přátel, a tak se z něj stal Spider-Man na plný úvazek. Ochrana města si však vybírá svoji daň a Petr čelí nečekaným fyzickým následkům. Zatímco bojuje o holý život, ve městě se vynořuje temná hrozba s nevídanou mocí. Dokáže Peter zachránit New York, když riskuje, že ztratí i to poslední, co mu zbylo – sama sebe?",
+   "genres": [
+    "Vědeckofantastický",
+    "Akční",
+    "Dobrodružný"
+   ],
+   "providers": [],
+   "rating": 8.4,
+   "length": "2 h 25 min"
+  },
+  {
+   "title": "Trinity",
+   "year": "2026",
+   "kind": "tv",
+   "src": "https://image.tmdb.org/t/p/original/abMj0IapWQkwcmIEN8EVAZkqNYJ.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Hrdinná námořní důstojnice se sblíží s ministrem obrany a začne rozplétat síť tajemství, která ho možná spojují s globální hrozbou.",
+   "genres": [
+    "Drama",
+    "War & Politics",
+    "Krimi"
+   ],
+   "providers": [],
+   "length": "1 řada",
+   "status": "Nový díl 1. prosince"
+  },
+  {
+   "title": "Clayface",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Příběh sleduje strhující pád talentovaného herce, jehož hvězda v Hollywoodu prudce stoupá. Když však jeho kariéru i osobní život začnou rozkládat posedlost, manipulace a nebezpečný vědecký experiment slibující dokonalou proměnu, stává se z něj něco mnohem děsivějšího než jen zlomený muž. Ztráta identity, hranice mezi láskou a posedlostí a ničivá cena ambicí se v tomto příběhu prolínají do mrazivé spirály, na jejímž konci čeká zrození monstra – bytosti bez pevné podoby, ale s nezastavitelnou touhou po pomstě.",
+   "genres": [
+    "Horor",
+    "Thriller",
+    "Vědeckofantastický"
+   ],
+   "providers": [],
+   "rating": 7.4,
+   "length": "1 h 49 min",
+   "status": "V kinech"
+  },
+  {
    "title": "Odyssea",
    "year": "2026",
    "kind": "movie",
@@ -106,21 +173,20 @@
    "length": "2 h 52 min"
   },
   {
-   "title": "Spider-Man: Zbrusu nový den",
+   "title": "Uvidíš všechno",
    "year": "2026",
    "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+   "src": "https://image.tmdb.org/t/p/original/rrbbzCyS45yooXpUGJatfptlHYI.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "Peter Parker dnes žije osamělý život. Jeho oběť pro záchranu multivesmíru jej vymazala z paměti a srdcí nejbližších přátel, a tak se z něj stal Spider-Man na plný úvazek. Ochrana města si však vybírá svoji daň a Petr čelí nečekaným fyzickým následkům. Zatímco bojuje o holý život, ve městě se vynořuje temná hrozba s nevídanou mocí. Dokáže Peter zachránit New York, když riskuje, že ztratí i to poslední, co mu zbylo – sama sebe?",
+   "overview": "Třicet čtyři dní předtím, než má nastoupit do vězení, pozve notoricky známá zakladatelka společnosti Theranos Elizabeth Holmes skeptický filmový štáb, aby zaznamenal každý její krok. To, co začíná jako intimní portrét, se promění v ohromující tříletou cestu.",
    "genres": [
-    "Vědeckofantastický",
-    "Akční",
-    "Dobrodružný"
+    "Dokumentární"
    ],
    "providers": [],
-   "rating": 8.5,
-   "length": "2 h 25 min"
+   "rating": 8.4,
+   "length": "2 h 55 min",
+   "status": "V kinech"
   },
   {
    "title": "Hexe: Magický svět",
@@ -131,51 +197,14 @@
    "height": 2160,
    "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
    "genres": [
-    "Dobrodružný",
     "Animovaný",
+    "Dobrodružný",
     "Fantasy"
    ],
    "providers": [],
-   "rating": 6.5,
+   "rating": 6.4,
    "length": "1 h 43 min",
    "status": "V kinech"
-  },
-  {
-   "title": "Clayface",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Příběh sleduje strhující pád talentovaného herce (Tom Rhys Harries), jehož hvězda v Hollywoodu prudce stoupá. Když však jeho kariéru i osobní život začnou rozkládat posedlost, manipulace a nebezpečný vědecký experiment slibující dokonalou proměnu, stává se z něj něco mnohem děsivějšího než jen zlomený muž. Ztráta identity, hranice mezi láskou a posedlostí a ničivá cena ambicí se v tomto příběhu prolínají do mrazivé spirály, na jejímž konci čeká zrození monstra – bytosti bez pevné podoby, ale s nezastavitelnou touhou po pomstě.",
-   "genres": [
-    "Horor",
-    "Thriller",
-    "Vědeckofantastický"
-   ],
-   "providers": [],
-   "rating": 7.4,
-   "length": "1 h 49 min",
-   "status": "V kinech"
-  },
-  {
-   "title": "Komáří pohár",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Po japonském útoku na Pearl Harbor narukují čtyři hvězdy amerického fotbalu k mariňákům. V jejich řadách pak objeví sílu bratrství a zjistí, jakou daň si vybírá válka.",
-   "genres": [
-    "Válečný",
-    "Drama"
-   ],
-   "providers": [
-    "Netflix"
-   ],
-   "rating": 7.5,
-   "length": "2 h 9 min",
-   "status": "Na Netflix"
   },
   {
    "title": "Pán prstenů: Prsteny moci",
@@ -198,38 +227,23 @@
    "status": "Na Amazon Prime Video"
   },
   {
-   "title": "Hrbáč, duch města Paříže",
+   "title": "Komáří pohár",
    "year": "2026",
    "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+   "src": "https://image.tmdb.org/t/p/original/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "V roce 1830 ohrožuje celou Paříž epidemie cholery. Hrbáč, na kterém chtějí lékaři dělat experimenty, se přitom zaplete do politiky a navíc se nešťastně zamiluje. (Netflix)",
+   "overview": "Po japonském útoku na Pearl Harbor narukují čtyři hvězdy amerického fotbalu k mariňákům. V jejich řadách pak objeví sílu bratrství a zjistí, jakou daň si vybírá válka.",
    "genres": [
+    "Válečný",
     "Drama"
    ],
    "providers": [
     "Netflix"
    ],
-   "rating": 6.8,
-   "length": "1 h 46 min",
+   "rating": 7.5,
+   "length": "2 h 9 min",
    "status": "Na Netflix"
-  },
-  {
-   "title": "Uvidíš všechno",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/rrbbzCyS45yooXpUGJatfptlHYI.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Třicet čtyři dní předtím, než má nastoupit do vězení, pozve notoricky známá zakladatelka společnosti Theranos Elizabeth Holmes skeptický filmový štáb, aby zaznamenal každý její krok. To, co začíná jako intimní portrét, se promění v ohromující tříletou cestu.",
-   "genres": [
-    "Dokumentární"
-   ],
-   "providers": [],
-   "rating": 8.4,
-   "length": "2 h 55 min",
-   "status": "V kinech"
   },
   {
    "title": "Mladý bojovník",
@@ -246,9 +260,27 @@
     "Apple TV",
     "Apple TV Amazon Channel"
    ],
-   "rating": 7.9,
+   "rating": 8.0,
    "length": "1 h 47 min",
    "status": "Na Apple TV"
+  },
+  {
+   "title": "Hrbáč, duch města Paříže",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "V roce 1830 ohrožuje celou Paříž epidemie cholery. Hrbáč, na kterém chtějí lékaři dělat experimenty, se přitom zaplete do politiky a navíc se nešťastně zamiluje. (Netflix)",
+   "genres": [
+    "Drama"
+   ],
+   "providers": [
+    "Netflix"
+   ],
+   "rating": 6.5,
+   "length": "1 h 46 min",
+   "status": "Na Netflix"
   },
   {
    "title": "V zajetí sítí",
@@ -267,19 +299,20 @@
    "length": "1 h 53 min"
   },
   {
-   "title": "Velrybí pád",
+   "title": "Šílená noc 2",
    "year": "2026",
    "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/shW2jHkQLZVv4Fko2rJDqTGU0gx.jpg",
+   "src": "https://image.tmdb.org/t/p/original/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "Po smrti svého otce (Josh Brolin) se Jay Gardiner (Austin Abrams) vydává potápět u pobřeží střední Kalifornie, aby našel jeho ostatky. Místo toho jej však spolkne obrovský vorvaň. Uvězněný v jeho břiše, s kyslíkem sotva na hodinu, Jay postupně zjišťuje, že právě zkušenosti a lekce, které mu otec předal, mohou být klíčem k jeho záchraně.",
+   "overview": "Když Santa zapomene na pravý význam Vánoc, ocitne se uprostřed rušného nákupního centra, jehož komunita zoufale potřebuje jeho pomoc. Jenže jeho kouzla jsou pryč a na záchranu centra před bandou nebezpečných grázlů mu nezbývá mnoho času. Santa musí znovu najít víru v dobro a na poslední chvíli povolat posily od jediné osoby, se kterou si žádný padouch nechce zahrávat – paní Clausové.",
    "genres": [
-    "Thriller"
+    "Akční",
+    "Komedie"
    ],
    "providers": [],
-   "rating": 6.5,
-   "length": "1 h 46 min"
+   "length": "1 h 50 min",
+   "status": "V kinech od 3. prosince"
   },
   {
    "title": "Wicker",
@@ -297,98 +330,6 @@
    "providers": [],
    "rating": 7.5,
    "length": "1 h 45 min"
-  },
-  {
-   "title": "Neségry",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/5zkLvvPk1Mb4Yf0JzHW6KDZZ41u.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Nádherně svérázná akční komedie, ve které Popelčina zlá nevlastní sestra Lilith ukradne víle Kmotřičce kouzelnou hůlku a převrátí tak známý příběh vzhůru nohama.",
-   "genres": [
-    "Animovaný",
-    "Rodinný",
-    "Komedie"
-   ],
-   "providers": [
-    "Netflix"
-   ],
-   "rating": 7.2,
-   "length": "1 h 47 min",
-   "status": "Na Netflix"
-  },
-  {
-   "title": "Všichni fotři jsou lotři",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Pokračování úspěšné komediální série, jejíž hrdina Greg Jebal má permanentní problémy s tchánem. Teď se navíc přidaly potíže s potenciální snachou, která si s Gregem vůbec nerozumí. Zato s jeho tchánem vychází podezřele dobře.",
-   "genres": [
-    "Komedie",
-    "Romantický"
-   ],
-   "providers": [],
-   "rating": 7.2,
-   "length": "1 h 45 min",
-   "status": "V kinech"
-  },
-  {
-   "title": "Vánoce na sílu",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Soupeřící nakladatelské editory Ryana Mitchella a Hannah Hendricksovou na cestě překvapí vánoční sněhová bouře. Jsou nuceni společně si pronajmout auto na cestu do New Yorku, kde oba očekává příležitost na záchranu kariéry. S přibývajícími lapáliemi a zajížďkami do malých měst po cestě sváteční nálada zvolna přetaví jejich zuřivé soupeření v něco nečekaného.",
-   "genres": [
-    "Romantický",
-    "Komedie"
-   ],
-   "providers": [
-    "Amazon Prime Video"
-   ],
-   "rating": 6.2,
-   "length": "1 h 50 min",
-   "status": "Na Amazon Prime Video"
-  },
-  {
-   "title": "Tělo",
-   "year": "2026",
-   "kind": "tv",
-   "src": "https://image.tmdb.org/t/p/original/cr5cwJzkm8nwiZLbXUb3ti0e40X.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Provinilé pocity, hříšné touhy a zjevení duchů? O Halloweenu uspořádá dívčí taneční soubor z katolické školy přijímací rituál pro novou členku, který se ale pekelně zvrtne.",
-   "genres": [
-    "Mysteriózní",
-    "Drama"
-   ],
-   "providers": [
-    "Netflix"
-   ],
-   "rating": 8.0,
-   "length": "1 řada",
-   "status": "Na Netflix"
-  },
-  {
-   "title": "Resident Evil",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Kurýr Bryan se vydává doručit zásilku do Raccoon City – města, které se mezitím propadá do naprostého chaosu po úniku smrtícího viru. Jak se ulice zaplňují nakaženými a realita se mění v noční můru, Bryan je nucen bojovat o přežití, improvizovat s omezenými prostředky a čelit nejen hordám nemrtvých, ale i rozpadu společnosti kolem sebe. Izolovaný, bez pomoci a bez jasného vysvětlení toho, co se vlastně stalo, se postupně dostává hlouběji do centra katastrofy – a zjišťuje, že za nákazou stojí něco mnohem děsivějšího, než si dokázal představit.",
-   "genres": [
-    "Horor",
-    "Vědeckofantastický",
-    "Dobrodružný"
-   ],
-   "providers": [],
-   "rating": 7.5,
-   "length": "1 h 34 min"
   },
   {
    "title": "Dexter: Vzkříšení",
@@ -412,6 +353,114 @@
    "status": "Nový díl 6. prosince"
   },
   {
+   "title": "Tělo",
+   "year": "2026",
+   "kind": "tv",
+   "src": "https://image.tmdb.org/t/p/original/cr5cwJzkm8nwiZLbXUb3ti0e40X.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Provinilé pocity, hříšné touhy a zjevení duchů? O Halloweenu uspořádá dívčí taneční soubor z katolické školy přijímací rituál pro novou členku, který se ale pekelně zvrtne.",
+   "genres": [
+    "Mysteriózní",
+    "Drama"
+   ],
+   "providers": [
+    "Netflix"
+   ],
+   "rating": 8.1,
+   "length": "1 řada",
+   "status": "Na Netflix"
+  },
+  {
+   "title": "Resident Evil",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Kurýr Bryan se vydává doručit zásilku do Raccoon City – města, které se mezitím propadá do naprostého chaosu po úniku smrtícího viru. Jak se ulice zaplňují nakaženými a realita se mění v noční můru, Bryan je nucen bojovat o přežití, improvizovat s omezenými prostředky a čelit nejen hordám nemrtvých, ale i rozpadu společnosti kolem sebe. Izolovaný, bez pomoci a bez jasného vysvětlení toho, co se vlastně stalo, se postupně dostává hlouběji do centra katastrofy – a zjišťuje, že za nákazou stojí něco mnohem děsivějšího, než si dokázal představit.",
+   "genres": [
+    "Horor",
+    "Vědeckofantastický",
+    "Dobrodružný"
+   ],
+   "providers": [],
+   "rating": 7.5,
+   "length": "1 h 34 min"
+  },
+  {
+   "title": "Všichni fotři jsou lotři",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Pokračování úspěšné komediální série, jejíž hrdina Greg Jebal má permanentní problémy s tchánem. Teď se navíc přidaly potíže s potenciální snachou, která si s Gregem vůbec nerozumí. Zato s jeho tchánem vychází podezřele dobře.",
+   "genres": [
+    "Komedie",
+    "Romantický"
+   ],
+   "providers": [],
+   "rating": 7.3,
+   "length": "1 h 45 min",
+   "status": "V kinech"
+  },
+  {
+   "title": "Breeder",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/1meyVfDLEhJ0mDwWf6zII7EmoMq.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
+   "genres": [
+    "Horor",
+    "Thriller"
+   ],
+   "providers": [],
+   "rating": 7.0,
+   "length": "1 h 37 min"
+  },
+  {
+   "title": "Neségry",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/5zkLvvPk1Mb4Yf0JzHW6KDZZ41u.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Nádherně svérázná akční komedie, ve které Popelčina zlá nevlastní sestra Lilith ukradne víle Kmotřičce kouzelnou hůlku a převrátí tak známý příběh vzhůru nohama.",
+   "genres": [
+    "Animovaný",
+    "Rodinný",
+    "Komedie"
+   ],
+   "providers": [
+    "Netflix"
+   ],
+   "rating": 7.2,
+   "length": "1 h 47 min",
+   "status": "Na Netflix"
+  },
+  {
+   "title": "Vánoce na sílu",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Soupeřící nakladatelské editory Ryana Mitchella a Hannah Hendricksovou na cestě překvapí vánoční sněhová bouře. Jsou nuceni společně si pronajmout auto na cestu do New Yorku, kde oba očekává příležitost na záchranu kariéry. S přibývajícími lapáliemi a zajížďkami do malých měst po cestě sváteční nálada zvolna přetaví jejich zuřivé soupeření v něco nečekaného.",
+   "genres": [
+    "Romantický",
+    "Komedie"
+   ],
+   "providers": [
+    "Amazon Prime Video"
+   ],
+   "rating": 6.2,
+   "length": "1 h 50 min",
+   "status": "Na Amazon Prime Video"
+  },
+  {
    "title": "The Hunting Wives",
    "year": "2025",
    "kind": "tv",
@@ -431,73 +480,24 @@
    "status": "Na Netflix"
   },
   {
-   "title": "Země gangů",
-   "year": "2025",
+   "title": "Sweetpea",
+   "year": "2024",
    "kind": "tv",
-   "src": "https://image.tmdb.org/t/p/original/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg",
+   "src": "https://image.tmdb.org/t/p/original/xE8SLBIwNQ1kkCz45XDaPYzv0wz.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "Harriganové a Stevensonové, dvě znepřátelené londýnské zločinecké rodiny, se střetávají v bitvě „zabij, nebo budeš zabit“, která hrozí rozvrátit impéria a zničit životy. V křížové palbě se ocitne Harry Da Souza, pouliční chytrák, který je stejně nebezpečný jako pohledný a který moc dobře ví, kde leží loajalita, když se střetnou protichůdné síly. Jakmile se království postaví proti království, hranice budou překročeny - a jedinou záchranou je záruka sázky na život: rodina nade vše.",
+   "overview": "Rhiannon Lewisová nedělá příliš velký dojem - lidé kolem ní na ulici procházejí bez jediného pohledu. Tedy až do chvíle, kdy se ocitne na hraně a přestane se ovládat. Rhiannonin život se promění, ale dokáže udržet vražedné tajemství?",
    "genres": [
-    "Krimi",
+    "Komedie",
     "Drama"
    ],
    "providers": [
     "SkyShowtime",
     "Sky Showtime Amazon Channel"
    ],
-   "rating": 8.7,
-   "length": "3 řady",
-   "status": "Na SkyShowtime"
-  },
-  {
-   "title": "Godzilla Minus Zero",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
-   "genres": [
-    "Vědeckofantastický",
-    "Horor",
-    "Akční"
-   ],
-   "providers": [],
-   "rating": 7.6,
-   "length": "2 h 15 min",
-   "status": "V kinech"
-  },
-  {
-   "title": "Další (ne)zdary Cliffa Boothe",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Píše se rok 1977 a Hollywood už není to, co býval. Zatímco kina po celém světě začínají ovládat vesmírné ságy a velkolepé blockbustery, Cliff Booth se pohybuje v mnohem špinavější realitě. Už to není jen kaskadér bez práce; stal se z něj muž, kterého studia volají, když mají problém, který policie nesmí vyřešit. Jako profesionální „fixer“ dostává Cliff zakázku, která ho zavede hluboko do podsvětí slunného Los Angeles. Musí vypátrat zmizelou herečku a přitom se proplétat mezi ambiciózními producenty, nebezpečnými gangy a stíny vlastní minulosti, která ho neustále dohání. V režii Davida Finchera a podle scénáře Quentina Tarantina přichází stylový kriminální thriller o muži, který s ledovým klidem a plechovkou piva v ruce uklidí jakýkoliv nepořádek. Ale v městě plném lží a neonů může být tentokrát i pro Cliffa Bootha cena za pravdu příliš vysoká.",
-   "genres": [
-    "Thriller",
-    "Krimi"
-   ],
-   "providers": [],
-   "length": "2 h 21 min"
-  },
-  {
-   "title": "Breeder",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/1meyVfDLEhJ0mDwWf6zII7EmoMq.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
-   "genres": [
-    "Horor",
-    "Thriller"
-   ],
-   "providers": [],
-   "rating": 7.1,
-   "length": "1 h 37 min"
+   "rating": 7.5,
+   "length": "2 řady",
+   "status": "Nový díl 3. prosince"
   },
   {
    "title": "VisionQuest",
@@ -519,19 +519,20 @@
    "status": "Na Disney Plus"
   },
   {
-   "title": "Fjord",
+   "title": "Harry Potter",
    "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
+   "kind": "tv",
+   "src": "https://image.tmdb.org/t/p/original/liHWCTCi3PK56P7fUJrxhu4OuJZ.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "Mladá rumunsko-norská rodina Gheorgiových se usadí v odlehlé vesnici u norských fjordů, kde hledá nový začátek. Vřelé přijetí ze strany nových sousedů však naruší nečekané obvinění, jež rozvrátí její poklidný život. Rozbíhá se vyšetřování a soudní proces, který proti sobě staví tradiční rodinné hodnoty a přísná pravidla norského systému na ochranu dětí.",
+   "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
    "genres": [
-    "Drama"
+    "Sci-Fi & Fantasy",
+    "Action & Adventure"
    ],
    "providers": [],
-   "rating": 7.3,
-   "length": "2 h 26 min"
+   "length": "1 řada",
+   "status": "Nový díl 25. prosince"
   }
  ]
 }
