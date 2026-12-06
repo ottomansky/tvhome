@@ -1,6 +1,6 @@
 {
  "source": "TMDB trending this week, streaming data by JustWatch. This product uses the TMDB API but is not endorsed or certified by TMDB.",
- "updated": "2026-12-05T13:23Z",
+ "updated": "2026-12-06T13:33Z",
  "items": [
   {
    "title": "Avengers: Doomsday",
@@ -20,6 +20,23 @@
    "status": "V kinech od 17. prosince"
   },
   {
+   "title": "Clayface",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/xSDoxv4pHvs4xZjvTb0Iqg1A6ro.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Příběh sleduje strhující pád talentovaného herce, jehož hvězda v Hollywoodu prudce stoupá. Když však jeho kariéru i osobní život začnou rozkládat posedlost, manipulace a nebezpečný vědecký experiment slibující dokonalou proměnu, stává se z něj něco mnohem děsivějšího než jen zlomený muž. Ztráta identity, hranice mezi láskou a posedlostí a ničivá cena ambicí se v tomto příběhu prolínají do mrazivé spirály, na jejímž konci čeká zrození monstra – bytosti bez pevné podoby, ale s nezastavitelnou touhou po pomstě.",
+   "genres": [
+    "Horor",
+    "Thriller",
+    "Vědeckofantastický"
+   ],
+   "providers": [],
+   "rating": 7.6,
+   "length": "1 h 49 min"
+  },
+  {
    "title": "Santův pytel dárků",
    "year": "2026",
    "kind": "movie",
@@ -35,32 +52,15 @@
    "providers": [
     "Amazon Prime Video"
    ],
-   "rating": 6.2,
+   "rating": 6.5,
    "length": "1 h 54 min",
    "status": "Na Amazon Prime Video"
-  },
-  {
-   "title": "Clayface",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Příběh sleduje strhující pád talentovaného herce, jehož hvězda v Hollywoodu prudce stoupá. Když však jeho kariéru i osobní život začnou rozkládat posedlost, manipulace a nebezpečný vědecký experiment slibující dokonalou proměnu, stává se z něj něco mnohem děsivějšího než jen zlomený muž. Ztráta identity, hranice mezi láskou a posedlostí a ničivá cena ambicí se v tomto příběhu prolínají do mrazivé spirály, na jejímž konci čeká zrození monstra – bytosti bez pevné podoby, ale s nezastavitelnou touhou po pomstě.",
-   "genres": [
-    "Horor",
-    "Thriller",
-    "Vědeckofantastický"
-   ],
-   "providers": [],
-   "rating": 7.5,
-   "length": "1 h 49 min"
   },
   {
    "title": "Duna: Část třetí",
    "year": "2026",
    "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+   "src": "https://image.tmdb.org/t/p/original/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
    "width": 3840,
    "height": 2160,
    "overview": "V závěru epické ságy kráčí Muad’dib, dědic nepředstavitelné moci, vstříc nevyhnutelnému osudu – naplnit prastarý plán a zrodit mezi lidmi vládce, jenž nepřijde z nebes, ale povstane z krve, víry a písku… aby ovládl osud všech.",
@@ -106,22 +106,6 @@
    "status": "V kinech"
   },
   {
-   "title": "Street Fighter",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Bývalá legenda bojových umění Ken Mastersprávě na vlastní kůži poznává, že světská sláva je fakt jen polní sláva, protože po letech vítězství, obdivu, bohatství, chlastu a holek, mu zbyl už jen ten chlast. Když mu tedy lehce záhadná Chun-Li nabídne, aby se zúčastnil připravovaného celosvětového turnaje těch největších ranařů, zatáhne rostoucí panděro a bez ohledu na možné důsledky s účastí souhlasí. Absence formy nebude jediným problémem, se kterým se bude Ken potýkat. Turnaje se totiž zúčastní i Ryu, jeho bývalý pokrevní bratr, se kterým se kdysi rozhádal. A to pořád není ta hlavní špatná zpráva. Organizátorovi turnaje nejde o ty nejkvalitnější sportovní výkony a korunovaci nejlepšího bojovníka, ale chce realizovat děsivě ďábelský plán, jenž mu při souhře okolností pomůže ovládnout celý svět. Před Kenem tak leží pořádná výzva a jestli v ní neuspěje, bude to pro všechny znamenat GAME OVER.",
-   "genres": [
-    "Akční",
-    "Fantasy"
-   ],
-   "providers": [],
-   "rating": 6.4,
-   "length": "2 h 0 min"
-  },
-  {
    "title": "Odyssea",
    "year": "2026",
    "kind": "movie",
@@ -139,6 +123,22 @@
    "length": "2 h 52 min"
   },
   {
+   "title": "Street Fighter",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Bývalá legenda bojových umění Ken Mastersprávě na vlastní kůži poznává, že světská sláva je fakt jen polní sláva, protože po letech vítězství, obdivu, bohatství, chlastu a holek, mu zbyl už jen ten chlast. Když mu tedy lehce záhadná Chun-Li nabídne, aby se zúčastnil připravovaného celosvětového turnaje těch největších ranařů, zatáhne rostoucí panděro a bez ohledu na možné důsledky s účastí souhlasí. Absence formy nebude jediným problémem, se kterým se bude Ken potýkat. Turnaje se totiž zúčastní i Ryu, jeho bývalý pokrevní bratr, se kterým se kdysi rozhádal. A to pořád není ta hlavní špatná zpráva. Organizátorovi turnaje nejde o ty nejkvalitnější sportovní výkony a korunovaci nejlepšího bojovníka, ale chce realizovat děsivě ďábelský plán, jenž mu při souhře okolností pomůže ovládnout celý svět. Před Kenem tak leží pořádná výzva a jestli v ní neuspěje, bude to pro všechny znamenat GAME OVER.",
+   "genres": [
+    "Akční",
+    "Fantasy"
+   ],
+   "providers": [],
+   "rating": 6.4,
+   "length": "2 h 0 min"
+  },
+  {
    "title": "Trinity",
    "year": "2026",
    "kind": "tv",
@@ -154,26 +154,27 @@
    "providers": [
     "Netflix"
    ],
+   "rating": 5.8,
    "length": "1 řada",
    "status": "Na Netflix"
   },
   {
-   "title": "Hunger Games: Úsvit sklizně",
+   "title": "Galeristka",
    "year": "2026",
    "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg",
+   "src": "https://image.tmdb.org/t/p/original/9124LLkc5VzlzseShFTOIn983Xd.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "Začíná Den sklizně padesátého ročníku Hladových her a všechny kraje Panemu svírá strach. Letos, bude do Kapitolu z každého kraje odveden dvojnásobný počet splátců. Haymitch Abernathy z Dvanáctého kraje touží po jediném – přežít den a vrátit se k milované dívce. Když ale mezi čtyřmi vybranými zazní jeho jméno, jeho sny se v jediném okamžiku rozplynou. Hry začínají – a Haymitch brzy pochopí, že nemá šanci vyhrát. Přesto se nehodlá vzdát. Dokáže svůj boj přenést až za hranice smrtící arény?.",
+   "overview": "Zadlužená galeristka Polina sází během veletrhu Art Basel Miami všechno na jednu kartu – výstavu vycházející hvězdy Stelly Burgess, která ji má po ošklivém rozvodu udržet mezi smetánkou. Když ale v galerii nešťastnou náhodou zemře influencer, dostane se svou asistentkou Kiki šílený nápad: nechat tělo na místě a vydávat ho za hlavní umělecký exponát. Věci se ale brzy vymknou kontrole, protože na stopě jim jsou jak dotěrní influenceři, tak i policie.",
    "genres": [
-    "Vědeckofantastický",
-    "Akční",
-    "Dobrodružný"
+    "Komedie",
+    "Drama"
    ],
-   "providers": [],
-   "rating": 7.7,
-   "length": "2 h 39 min",
-   "status": "V kinech"
+   "providers": [
+    "Netflix"
+   ],
+   "length": "1 h 29 min",
+   "status": "Na Netflix"
   },
   {
    "title": "Blade Runner 2099",
@@ -195,19 +196,22 @@
    "status": "Na Amazon Prime Video"
   },
   {
-   "title": "Galeristka",
+   "title": "Hunger Games: Úsvit sklizně",
    "year": "2026",
    "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/9124LLkc5VzlzseShFTOIn983Xd.jpg",
+   "src": "https://image.tmdb.org/t/p/original/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "Zadlužená galeristka Polina sází během veletrhu Art Basel Miami všechno na jednu kartu – výstavu vycházející hvězdy Stelly Burgess, která ji má po ošklivém rozvodu udržet mezi smetánkou. Když ale v galerii nešťastnou náhodou zemře influencer, dostane se svou asistentkou Kiki šílený nápad: nechat tělo na místě a vydávat ho za hlavní umělecký exponát. Věci se ale brzy vymknou kontrole, protože na stopě jim jsou jak dotěrní influenceři, tak i policie.",
+   "overview": "Začíná Den sklizně padesátého ročníku Hladových her a všechny kraje Panemu svírá strach. Letos, bude do Kapitolu z každého kraje odveden dvojnásobný počet splátců. Haymitch Abernathy z Dvanáctého kraje touží po jediném – přežít den a vrátit se k milované dívce. Když ale mezi čtyřmi vybranými zazní jeho jméno, jeho sny se v jediném okamžiku rozplynou. Hry začínají – a Haymitch brzy pochopí, že nemá šanci vyhrát. Přesto se nehodlá vzdát. Dokáže svůj boj přenést až za hranice smrtící arény?.",
    "genres": [
-    "Komedie",
-    "Drama"
+    "Vědeckofantastický",
+    "Akční",
+    "Dobrodružný"
    ],
    "providers": [],
-   "length": "1 h 34 min"
+   "rating": 7.7,
+   "length": "2 h 39 min",
+   "status": "V kinech"
   },
   {
    "title": "Šílená noc 2",
@@ -242,6 +246,46 @@
    "status": "V kinech"
   },
   {
+   "title": "Na Vánoce o den více",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/91wLJ3ma8ZoJL5pEjjUItJVHTte.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Mae uvízne ve vánoční časové smyčce. Aby dosáhla na vysněnou budoucnost, musí znovu prožívat rodinnou dovolenou a vyznat lásku muži, kterého celá léta tajně miluje.",
+   "genres": [
+    "Romantický",
+    "Komedie",
+    "Fantasy"
+   ],
+   "providers": [
+    "Netflix"
+   ],
+   "rating": 6.6,
+   "length": "1 h 47 min",
+   "status": "Na Netflix"
+  },
+  {
+   "title": "Pán prstenů: Prsteny moci",
+   "year": "2022",
+   "kind": "tv",
+   "src": "https://image.tmdb.org/t/p/original/i1phX1JpaqSnHBBGta6LBFYVCZq.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Začínáme dobou relativního míru a sledujeme společenství postav, které čelí znovuobjevení zla ve Středozemi. Od nejtemnějších hlubin Mlžných hor přes majestátní lesy Lindonu, dechberoucí ostrovní království Númenor, až po nejzazší kouty mapy, stvoří tato království a postavy dědictví, která přežívají ještě dlouho po jejich odchodu.",
+   "genres": [
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ],
+   "providers": [
+    "Amazon Prime Video",
+    "Oneplay"
+   ],
+   "rating": 7.2,
+   "length": "3 řady",
+   "status": "Na Amazon Prime Video"
+  },
+  {
    "title": "Hexe: Magický svět",
    "year": "2026",
    "kind": "movie",
@@ -258,24 +302,6 @@
    "rating": 6.5,
    "length": "1 h 43 min",
    "status": "V kinech"
-  },
-  {
-   "title": "Hrbáč, duch města Paříže",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "V roce 1830 ohrožuje celou Paříž epidemie cholery. Hrbáč, na kterém chtějí lékaři dělat experimenty, se přitom zaplete do politiky a navíc se nešťastně zamiluje. (Netflix)",
-   "genres": [
-    "Drama"
-   ],
-   "providers": [
-    "Netflix"
-   ],
-   "rating": 6.7,
-   "length": "1 h 46 min",
-   "status": "Na Netflix"
   },
   {
    "title": "Dexter: Vzkříšení",
@@ -299,25 +325,6 @@
    "status": "Nový díl 6. prosince"
   },
   {
-   "title": "Na Vánoce o den více",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/91wLJ3ma8ZoJL5pEjjUItJVHTte.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Mae uvízne ve vánoční časové smyčce. Aby dosáhla na vysněnou budoucnost, musí znovu prožívat rodinnou dovolenou a vyznat lásku muži, kterého celá léta tajně miluje.",
-   "genres": [
-    "Romantický",
-    "Komedie",
-    "Fantasy"
-   ],
-   "providers": [
-    "Netflix"
-   ],
-   "length": "1 h 47 min",
-   "status": "Na Netflix"
-  },
-  {
    "title": "Tělo",
    "year": "2026",
    "kind": "tv",
@@ -337,61 +344,108 @@
    "status": "Na Netflix"
   },
   {
-   "title": "Godzilla Minus Zero",
+   "title": "Pýcha a předsudek",
    "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
-   "genres": [
-    "Vědeckofantastický",
-    "Horor",
-    "Akční"
-   ],
-   "providers": [],
-   "rating": 7.6,
-   "length": "2 h 15 min",
-   "status": "V kinech"
-  },
-  {
-   "title": "Pán prstenů: Prsteny moci",
-   "year": "2022",
    "kind": "tv",
-   "src": "https://image.tmdb.org/t/p/original/i1phX1JpaqSnHBBGta6LBFYVCZq.jpg",
+   "src": "https://image.tmdb.org/t/p/original/eVyHdSC53TJhwPxhpG1P8mtsKqY.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "Začínáme dobou relativního míru a sledujeme společenství postav, které čelí znovuobjevení zla ve Středozemi. Od nejtemnějších hlubin Mlžných hor přes majestátní lesy Lindonu, dechberoucí ostrovní království Númenor, až po nejzazší kouty mapy, stvoří tato království a postavy dědictví, která přežívají ještě dlouho po jejich odchodu.",
+   "overview": "Věrná a přitom svěží adaptace klasického románu, ve které si k sobě Elizabeth Bennetová a pan Darcy postupně najdou cestu. Napoprvé si totiž do oka rozhodně nepadli.",
    "genres": [
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ],
-   "providers": [
-    "Amazon Prime Video",
-    "Oneplay"
-   ],
-   "rating": 7.2,
-   "length": "3 řady",
-   "status": "Na Amazon Prime Video"
-  },
-  {
-   "title": "Komáří pohár",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Po japonském útoku na Pearl Harbor narukují čtyři hvězdy amerického fotbalu k mariňákům. V jejich řadách pak objeví sílu bratrství a zjistí, jakou daň si vybírá válka.",
-   "genres": [
-    "Válečný",
     "Drama"
    ],
    "providers": [
     "Netflix"
    ],
-   "rating": 7.5,
-   "length": "2 h 9 min",
+   "length": "1 řada",
    "status": "Na Netflix"
+  },
+  {
+   "title": "Hrbáč, duch města Paříže",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "V roce 1830 ohrožuje celou Paříž epidemie cholery. Hrbáč, na kterém chtějí lékaři dělat experimenty, se přitom zaplete do politiky a navíc se nešťastně zamiluje. (Netflix)",
+   "genres": [
+    "Drama"
+   ],
+   "providers": [
+    "Netflix"
+   ],
+   "rating": 6.7,
+   "length": "1 h 46 min",
+   "status": "Na Netflix"
+  },
+  {
+   "title": "சீன்",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/zYiUafcGC7JqK01GYbkimBYNaUR.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
+   "genres": [
+    "Komedie",
+    "Romantický",
+    "Krimi"
+   ],
+   "providers": [
+    "Netflix"
+   ],
+   "length": "2 h 29 min",
+   "status": "Na Netflix"
+  },
+  {
+   "title": "Všichni fotři jsou lotři",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Pokračování úspěšné komediální série, jejíž hrdina Greg Jebal má permanentní problémy s tchánem. Teď se navíc přidaly potíže s potenciální snachou, která si s Gregem vůbec nerozumí. Zato s jeho tchánem vychází podezřele dobře.",
+   "genres": [
+    "Komedie",
+    "Romantický"
+   ],
+   "providers": [],
+   "rating": 7.1,
+   "length": "1 h 45 min",
+   "status": "V kinech"
+  },
+  {
+   "title": "Hope",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/3KvGTuNX47Pdqlg9ossua2TFKrZ.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "V odlehlé jihokorejské vesnici Hope Harbor dojde k sérii záhadných a násilných incidentů, které místní připisují neznámému tvorovi. Policejní náčelník Bum-seok a policistka Sung-ae se vydávají zjistit, co se skutečně stalo. Mezitím se do nedalekého lesa vypraví skupina lovců v čele se Sung-kim, aby záhadnou bytost vypátrali. Brzy se však z lovců stává kořist. Nic není takové, jak se na první pohled zdá, a to, co lidé považují za skutečnost, může být pouhým klamem. Z neznalosti a strachu se rodí nedůvěra, která postupně přerůstá v konflikt mezi lidmi. Události se začnou vymykat kontrole a zdánlivě izolovaný incident nabývá rozměrů katastrofy, jejíž důsledky mohou být až kosmické.",
+   "genres": [
+    "Vědeckofantastický",
+    "Mysteriózní",
+    "Akční"
+   ],
+   "providers": [],
+   "rating": 7.0,
+   "length": "2 h 45 min"
+  },
+  {
+   "title": "Posvátný klenot",
+   "year": "2026",
+   "kind": "tv",
+   "src": "https://image.tmdb.org/t/p/original/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "V roce 1258 po téměř třiceti letech války proti Mongolům hrozí Korju porážka. Císař nařídí, aby byl nalezen posvátný klenot Avalókitéšvary. Elitní válečníci Jabjolčcho vyrážejí z Kangda a putují po vypleněné zemi a překročí Paktu-dagan, přičemž se vyhýbají mongolským vojákům. Když dorazí na pevninské Korjo, zjišťují, jak zpustošené je, a brzy se za nimi pustí nejstrašnější mongolská jednotka.",
+   "genres": [
+    "Drama",
+    "Action & Adventure"
+   ],
+   "providers": [],
+   "length": "1 řada",
+   "status": "Nový díl 6. prosince"
   },
   {
    "title": "Resident Evil",
@@ -427,38 +481,22 @@
    "length": "2 h 39 min"
   },
   {
-   "title": "Pýcha a předsudek",
-   "year": "2026",
-   "kind": "tv",
-   "src": "https://image.tmdb.org/t/p/original/eVyHdSC53TJhwPxhpG1P8mtsKqY.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Věrná a přitom svěží adaptace klasického románu, ve které si k sobě Elizabeth Bennetová a pan Darcy postupně najdou cestu. Napoprvé si totiž do oka rozhodně nepadli.",
-   "genres": [
-    "Drama"
-   ],
-   "providers": [],
-   "length": "1 řada"
-  },
-  {
-   "title": "Vzhlížet ke hvězdám",
+   "title": "Godzilla Minus Zero",
    "year": "2026",
    "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/yhCHnkidQdR3lksbdyFxduRXFPK.jpg",
+   "src": "https://image.tmdb.org/t/p/original/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "Ve strhujícím epickém thrilleru, který se odehrává ve světě, kde přežití je instinkt, ale lidskost je volbou, vypráví Ridley Scott příběh Higa, mladého pilota, který si společně s vojenským survivalistou Bangleyem vybudoval efektivní, ale izolovanou usedlost v brutálním postapokalyptickém světě. Teprve záhadný rádiový signál podnítí Higa k výpravě do neznáma, kde hledá naději v jejichž existenci stále věří.",
+   "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
    "genres": [
-    "Akční",
-    "Thriller",
-    "Vědeckofantastický"
+    "Vědeckofantastický",
+    "Horor",
+    "Akční"
    ],
-   "providers": [
-    "Disney Plus"
-   ],
-   "rating": 7.2,
-   "length": "1 h 58 min",
-   "status": "Na Disney Plus"
+   "providers": [],
+   "rating": 7.6,
+   "length": "2 h 15 min",
+   "status": "V kinech"
   },
   {
    "title": "Pochybná dohoda",
@@ -482,59 +520,20 @@
    "status": "Nový díl 8. prosince"
   },
   {
-   "title": "Fool Night",
-   "year": "2026",
-   "kind": "tv",
-   "src": "https://image.tmdb.org/t/p/original/75yOZKHRtNnACeAHw3uVcn1bALG.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "V budoucnosti, kde nesvítí Slunce, se lidi změní v rostliny, aby vyráběli kyslík. Zoufalý mladík, co takovou proměnou prochází, odhalí spiknutí, které má hodně hluboké kořeny.",
-   "genres": [
-    "Animovaný",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ],
-   "providers": [
-    "Netflix"
-   ],
-   "length": "1 řada",
-   "status": "Na Netflix"
-  },
-  {
-   "title": "Hope",
+   "title": "Club Kid",
    "year": "2026",
    "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/3KvGTuNX47Pdqlg9ossua2TFKrZ.jpg",
+   "src": "https://image.tmdb.org/t/p/original/ravaBp5RQ0sOpilnG8xSFN7iNjj.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "V odlehlé jihokorejské vesnici Hope Harbor dojde k sérii záhadných a násilných incidentů, které místní připisují neznámému tvorovi. Policejní náčelník Bum-seok a policistka Sung-ae se vydávají zjistit, co se skutečně stalo. Mezitím se do nedalekého lesa vypraví skupina lovců v čele se Sung-kim, aby záhadnou bytost vypátrali. Brzy se však z lovců stává kořist. Nic není takové, jak se na první pohled zdá, a to, co lidé považují za skutečnost, může být pouhým klamem. Z neznalosti a strachu se rodí nedůvěra, která postupně přerůstá v konflikt mezi lidmi. Události se začnou vymykat kontrole a zdánlivě izolovaný incident nabývá rozměrů katastrofy, jejíž důsledky mohou být až kosmické.",
+   "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
    "genres": [
-    "Vědeckofantastický",
-    "Mysteriózní",
-    "Akční"
-   ],
-   "providers": [],
-   "rating": 6.9,
-   "length": "2 h 45 min"
-  },
-  {
-   "title": "Mladý bojovník",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Jake je raněný Navy SEAL, který se ujme role mentora svého stydlivého, ztrápeného synovce Marca. Než Marc nastoupí na střední školu, Jake ho pomocí principů z vojenského výcviku učí, jak se stát mladým bojovníkem.",
-   "genres": [
+    "Komedie",
     "Drama"
    ],
-   "providers": [
-    "Apple TV",
-    "Apple TV Amazon Channel"
-   ],
-   "rating": 7.9,
-   "length": "1 h 47 min",
-   "status": "Na Apple TV"
+   "providers": [],
+   "rating": 8.1,
+   "length": "2 h 2 min"
   }
  ]
 }
