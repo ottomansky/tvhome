@@ -1,12 +1,12 @@
 {
  "source": "TMDB trending this week, streaming data by JustWatch. This product uses the TMDB API but is not endorsed or certified by TMDB.",
- "updated": "2026-12-10T19:44Z",
+ "updated": "2026-12-11T20:57Z",
  "items": [
   {
    "title": "Avengers: Doomsday",
    "year": "2026",
    "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+   "src": "https://image.tmdb.org/t/p/original/vEfc6KRianTgAw66NXxNtHX0zap.jpg",
    "width": 3840,
    "height": 2160,
    "overview": "Oblíbení hrdinové ze tří odlišných vesmírů míří na smrtící střetný kurz a čelí existenční hrozbě, jakou dosud nepoznali.",
@@ -39,7 +39,7 @@
    "title": "Clayface",
    "year": "2026",
    "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+   "src": "https://image.tmdb.org/t/p/original/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
    "width": 3840,
    "height": 2160,
    "overview": "Příběh sleduje strhující pád talentovaného herce, jehož hvězda v Hollywoodu prudce stoupá. Když však jeho kariéru i osobní život začnou rozkládat posedlost, manipulace a nebezpečný vědecký experiment slibující dokonalou proměnu, stává se z něj něco mnohem děsivějšího než jen zlomený muž. Ztráta identity, hranice mezi láskou a posedlostí a ničivá cena ambicí se v tomto příběhu prolínají do mrazivé spirály, na jejímž konci čeká zrození monstra – bytosti bez pevné podoby, ale s nezastavitelnou touhou po pomstě.",
@@ -53,24 +53,35 @@
    "length": "1 h 49 min"
   },
   {
-   "title": "Santův pytel dárků",
+   "title": "Špatný den",
    "year": "2026",
    "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+   "src": "https://image.tmdb.org/t/p/original/y88McjeVUJkAMOX2LuWPyFtyhQg.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "Když Santův ikonický červený pytel ukradne zhrzená elfka plná zášti, Vánoce jsou náhle v ohrožení. Do nejdůležitější noci v roce zbývá jen málo času, a tak Santa naverbuje zloděje ze svého „seznamu hříšníků\". Ten dá rychle dohromady partu zločinecky talentovaných outsiderů, kteří se s malou pomocí elfů a sobů pokusí provést tu nejnečekanější loupež svého života.",
+   "overview": "Svobodná matka Joy prožívá jeden z nejhorších a nejšílenějších dnů svého života. I tak se ale snaží dodržet malý slib, který dala dceři. Komedie s Cameron Diaz.",
    "genres": [
-    "Rodinný",
-    "Komedie",
-    "Akční"
+    "Komedie"
    ],
-   "providers": [
-    "Amazon Prime Video"
+   "providers": [],
+   "length": "1 h 40 min"
+  },
+  {
+   "title": "Wildwood: Tajemství zakázaného lesa",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/kTkAxeGZeAPfjMxtb9LOWs6PHfx.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Poté, co jejího malého bratra unese hejno vran, vydává se paličatá Prue za jeho záchranou do neprostupné divočiny kousek za Portlandem. Spolu s neohrabaným, ale odvážným spolužákem Curtisem proniká do tajemného světa strážných orlů, divokých válečníků a mytických bytostí. Malý Mac se stal součástí plánů zlověstné královny, která kuje plány na zničení celého lesa. Aby se jí Prue dokázala postavit a svého brášku zachránit, musí v sobě najít sílu, o které neměla ani tušení. Ve hře není jen jeden lidský život, ale i osud celé země.",
+   "genres": [
+    "Animovaný",
+    "Dobrodružný",
+    "Fantasy"
    ],
-   "rating": 6.5,
-   "length": "1 h 54 min",
-   "status": "Na Amazon Prime Video"
+   "providers": [],
+   "rating": 8.3,
+   "length": "2 h 12 min"
   },
   {
    "title": "Signál",
@@ -112,43 +123,10 @@
    "status": "V kinech"
   },
   {
-   "title": "Wildwood: Tajemství zakázaného lesa",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/kTkAxeGZeAPfjMxtb9LOWs6PHfx.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Poté, co jejího malého bratra unese hejno vran, vydává se paličatá Prue za jeho záchranou do neprostupné divočiny kousek za Portlandem. Spolu s neohrabaným, ale odvážným spolužákem Curtisem proniká do tajemného světa strážných orlů, divokých válečníků a mytických bytostí. Malý Mac se stal součástí plánů zlověstné královny, která kuje plány na zničení celého lesa. Aby se jí Prue dokázala postavit a svého brášku zachránit, musí v sobě najít sílu, o které neměla ani tušení. Ve hře není jen jeden lidský život, ale i osud celé země.",
-   "genres": [
-    "Animovaný",
-    "Dobrodružný",
-    "Fantasy"
-   ],
-   "providers": [],
-   "rating": 8.3,
-   "length": "2 h 12 min"
-  },
-  {
-   "title": "Uvidíš všechno",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/rrbbzCyS45yooXpUGJatfptlHYI.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Třicet čtyři dní předtím, než má nastoupit do vězení, pozve notoricky známá zakladatelka společnosti Theranos Elizabeth Holmes skeptický filmový štáb, aby zaznamenal každý její krok. To, co začíná jako intimní portrét, se promění v ohromující tříletou cestu.",
-   "genres": [
-    "Dokumentární"
-   ],
-   "providers": [],
-   "rating": 8.3,
-   "length": "2 h 55 min",
-   "status": "V kinech"
-  },
-  {
    "title": "Spider-Man: Zbrusu nový den",
    "year": "2026",
    "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+   "src": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
    "width": 3840,
    "height": 2160,
    "overview": "Peter Parker dnes žije osamělý život. Jeho oběť pro záchranu multivesmíru jej vymazala z paměti a srdcí nejbližších přátel, a tak se z něj stal Spider-Man na plný úvazek. Ochrana města si však vybírá svoji daň a Petr čelí nečekaným fyzickým následkům. Zatímco bojuje o holý život, ve městě se vynořuje temná hrozba s nevídanou mocí. Dokáže Peter zachránit New York, když riskuje, že ztratí i to poslední, co mu zbylo – sama sebe?",
@@ -180,6 +158,26 @@
    "length": "2 h 52 min"
   },
   {
+   "title": "Santův pytel dárků",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Když Santův ikonický červený pytel ukradne zhrzená elfka plná zášti, Vánoce jsou náhle v ohrožení. Do nejdůležitější noci v roce zbývá jen málo času, a tak Santa naverbuje zloděje ze svého „seznamu hříšníků\". Ten dá rychle dohromady partu zločinecky talentovaných outsiderů, kteří se s malou pomocí elfů a sobů pokusí provést tu nejnečekanější loupež svého života.",
+   "genres": [
+    "Rodinný",
+    "Komedie",
+    "Akční"
+   ],
+   "providers": [
+    "Amazon Prime Video"
+   ],
+   "rating": 6.5,
+   "length": "1 h 54 min",
+   "status": "Na Amazon Prime Video"
+  },
+  {
    "title": "Galeristka",
    "year": "2026",
    "kind": "movie",
@@ -194,63 +192,9 @@
    "providers": [
     "Netflix"
    ],
-   "rating": 6.1,
+   "rating": 6.2,
    "length": "1 h 29 min",
    "status": "Na Netflix"
-  },
-  {
-   "title": "Blade Runner 2099",
-   "year": "2026",
-   "kind": "tv",
-   "src": "https://image.tmdb.org/t/p/original/uOlIq21Rx0Sl7y39b1znTfQYGb7.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Cora, uprchlice, která se stala Blade Runnerem, spojí síly s umírající replikantkou Olwen, aby v nově zrozeném Los Angeles vypátraly jiného uprchlíka. Společně odhalí pravdu, která hrozí zničením jejich křehkého města.",
-   "genres": [
-    "Sci-Fi & Fantasy",
-    "Drama"
-   ],
-   "providers": [
-    "Amazon Prime Video"
-   ],
-   "rating": 6.3,
-   "length": "1 řada",
-   "status": "Na Amazon Prime Video"
-  },
-  {
-   "title": "Resident Evil",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/tPawm1uKbzaRaOTOVkarY2sZxsz.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Kurýr Bryan se vydává doručit zásilku do Raccoon City – města, které se mezitím propadá do naprostého chaosu po úniku smrtícího viru. Jak se ulice zaplňují nakaženými a realita se mění v noční můru, Bryan je nucen bojovat o přežití, improvizovat s omezenými prostředky a čelit nejen hordám nemrtvých, ale i rozpadu společnosti kolem sebe. Izolovaný, bez pomoci a bez jasného vysvětlení toho, co se vlastně stalo, se postupně dostává hlouběji do centra katastrofy – a zjišťuje, že za nákazou stojí něco mnohem děsivějšího, než si dokázal představit.",
-   "genres": [
-    "Horor",
-    "Vědeckofantastický",
-    "Dobrodružný"
-   ],
-   "providers": [],
-   "rating": 7.5,
-   "length": "1 h 34 min"
-  },
-  {
-   "title": "Posvátný klenot",
-   "year": "2026",
-   "kind": "tv",
-   "src": "https://image.tmdb.org/t/p/original/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "V roce 1258 po téměř třiceti letech války proti Mongolům hrozí Korju porážka. Císař nařídí, aby byl nalezen posvátný klenot Avalókitéšvary. Elitní válečníci Jabjolčcho vyrážejí z Kangda a putují po vypleněné zemi a překročí Paktu-dagan, přičemž se vyhýbají mongolským vojákům. Když dorazí na pevninské Korjo, zjišťují, jak zpustošené je, a brzy se za nimi pustí nejstrašnější mongolská jednotka.",
-   "genres": [
-    "Drama",
-    "Action & Adventure"
-   ],
-   "providers": [
-    "Amazon Prime Video"
-   ],
-   "length": "1 řada",
-   "status": "Nový díl 12. prosince"
   },
   {
    "title": "Hunger Games: Úsvit sklizně",
@@ -271,22 +215,44 @@
    "status": "V kinech"
   },
   {
-   "title": "Spider-Man: Až za paralelní světy",
-   "year": "2027",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/7tT2w75p69nll5PvALpWFCYx5dU.jpg",
+   "title": "Dexter: Vzkříšení",
+   "year": "2025",
+   "kind": "tv",
+   "src": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "Hunted by Miguel O'Hara's Spider Society and uncertain whether he can trust the friends who once stood beside him, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler - an alternate version of himself who never became Spider-Man. With his father's life at stake, Miles has to find his way home and fight to change a future he refuses to believe is already written.",
+   "overview": "Po probuzení z kómatu deset týdnů poté, co ho zasáhla do hrudníku kulka vypálená ze zbraně jeho vlastního syna, Dexter Morgan zjišťuje, že Harrison beze stopy zmizel. Dexter si uvědomuje závažnost toho, čím si musel projít jeho syn, vydává se do New Yorku, odhodlán ho najít a vše napravit. Toto usmíření však nebude tak jednoduché. Když dorazí Angel Batista z Miami Metro se svými otázkami, Dexter si uvědomí, že ho jeho minulost rychle dohání. Ve městě, které nikdy nespí, se otec a syn potýkají se svou vlastní temnotou a brzy se ocitají hlouběji, než si kdy dokázali představit. Ven ze toho všeho vede jen jedna jediná cesta – ta společná.",
    "genres": [
-    "Animovaný",
-    "Akční",
-    "Dobrodružný"
+    "Krimi",
+    "Drama",
+    "Mysteriózní"
    ],
-   "providers": []
+   "providers": [
+    "SkyShowtime",
+    "Sky Showtime Amazon Channel"
+   ],
+   "rating": 8.5,
+   "length": "2 řady",
+   "status": "Nový díl 13. prosince"
   },
   {
-   "title": "Klara and the Sun",
+   "title": "Ve jménu jiného",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/9qAQeiTQo8EwG7kVEZEtzThUKw9.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Chlápek se přijde přiznat na policejní stanici a brzy prozradí rafinované spiknutí, které odstartuje zvrácenou hru, co souvisí s prapodivnou vraždou.",
+   "genres": [
+    "Thriller",
+    "Krimi",
+    "Drama"
+   ],
+   "providers": [],
+   "length": "2 h 6 min"
+  },
+  {
+   "title": "Klára a slunce",
    "year": "2026",
    "kind": "movie",
    "src": "https://image.tmdb.org/t/p/original/hvOwnZAskObHN3jAffyXV1X1rg2.jpg",
@@ -298,8 +264,123 @@
     "Drama"
    ],
    "providers": [],
-   "rating": 6.0,
+   "rating": 5.9,
    "length": "1 h 56 min"
+  },
+  {
+   "title": "Permafrost",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/vuxT3TEvzfMB0PCFVt4O4A4DiDL.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Příběh sleduje Marcuse Tella a Ann Wildingovou, nejnepravděpodobnější dvojici švédské policie, která je nucena spojit síly, když jejich zdánlivě zcela odlišná vyšetřování vedou ke stejnému dramatickému závěru: k útoku během stockholmského Nobelova týdne.",
+   "genres": [
+    "Komedie",
+    "Akční"
+   ],
+   "providers": [],
+   "length": "1 h 45 min"
+  },
+  {
+   "title": "Godzilla x Kong: Supernova",
+   "year": "2027",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/8BPQq2qic7qpbZTIm5ZGYR7bBfy.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "When crystalline meteors crash to Earth, rookie Monarch employee Jesse discovers they are the first sign of a far more dangerous cosmic threat. Alliances both human and Titan are tested as she convinces her superiors, including Titan veterinarian Trapper, to join forces with Godzilla and Kong against an impending global cataclysm. But when Kong is infected by an enemy hellbent on destroying Godzilla, Earth stands on the brink of annihilation.",
+   "genres": [
+    "Vědeckofantastický",
+    "Akční",
+    "Dobrodružný"
+   ],
+   "providers": []
+  },
+  {
+   "title": "Šílená noc 2",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Když Santa zapomene na pravý význam Vánoc, ocitne se uprostřed rušného nákupního centra, jehož komunita zoufale potřebuje jeho pomoc. Jenže jeho kouzla jsou pryč a na záchranu centra před bandou nebezpečných grázlů mu nezbývá mnoho času. Santa musí znovu najít víru v dobro a na poslední chvíli povolat posily od jediné osoby, se kterou si žádný padouch nechce zahrávat – paní Clausové.",
+   "genres": [
+    "Akční",
+    "Komedie"
+   ],
+   "providers": [],
+   "rating": 6.7,
+   "length": "1 h 50 min",
+   "status": "V kinech"
+  },
+  {
+   "title": "Revolta",
+   "year": "2026",
+   "kind": "tv",
+   "src": "https://image.tmdb.org/t/p/original/g1Jcct4mkdxsTqmV93JcPeQGMJB.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "V Polsku se v roce 1989 probírá k životu demokracie a ve věznici Mroki se hroutí staré pořádky. Zabrání tam protřelý kriminálník s nadějným politikem krveprolití?",
+   "genres": [
+    "Drama"
+   ],
+   "providers": [
+    "Netflix"
+   ],
+   "length": "1 řada",
+   "status": "Na Netflix"
+  },
+  {
+   "title": "Jen vraždy v budově",
+   "year": "2021",
+   "kind": "tv",
+   "src": "https://image.tmdb.org/t/p/original/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Seriál \"Jen vraždy v budově\" pojednává o třech cizích lidech, kteří sdílejí posedlost skutečnými zločiny a do jednoho se zapletou, když vyšetřují záhadnou smrt souseda v jejich newyorském činžovním domě.",
+   "genres": [
+    "Komedie",
+    "Mysteriózní",
+    "Krimi"
+   ],
+   "providers": [
+    "Disney Plus"
+   ],
+   "rating": 8.4,
+   "length": "6 řad",
+   "status": "Nový díl 15. prosince"
+  },
+  {
+   "title": "Uvidíš všechno",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/rrbbzCyS45yooXpUGJatfptlHYI.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Třicet čtyři dní předtím, než má nastoupit do vězení, pozve notoricky známá zakladatelka společnosti Theranos Elizabeth Holmes skeptický filmový štáb, aby zaznamenal každý její krok. To, co začíná jako intimní portrét, se promění v ohromující tříletou cestu.",
+   "genres": [
+    "Dokumentární"
+   ],
+   "providers": [],
+   "rating": 8.3,
+   "length": "2 h 55 min",
+   "status": "V kinech"
+  },
+  {
+   "title": "Vražda JonBenét Ramseyové",
+   "year": "2026",
+   "kind": "tv",
+   "src": "https://image.tmdb.org/t/p/original/1iXlTdOWpMeCHftkMFwUAG3w02s.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Patsy a John Ramseyovi se vyrovnávají se zármutkem i s mediálním šílenstvím, které se strhlo kolem vraždy jejich dcery. Do toho jim přidělává vrásky diletantství vyšetřovatelů.",
+   "genres": [
+    "Drama",
+    "Krimi"
+   ],
+   "providers": [],
+   "length": "1 řada"
   },
   {
    "title": "Velrybí pád",
@@ -315,6 +396,56 @@
    "providers": [],
    "rating": 7.2,
    "length": "1 h 46 min"
+  },
+  {
+   "title": "Ježek Sonic 4",
+   "year": "2027",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/4Sh2c33WHf1KxX8UYuYLIroaVEv.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Just when life in Green Hills seems back to normal, a mysterious hammer-wielding hedgehog named Amy arrives to deliver a warning; Sonic's arch nemesis Dr. Robotnik is alive and planning to rewrite history in order to rule the world. Now it's up to Sonic and his friends, along with Shadow, to embark on a high-speed thrill ride through time to stop Robotnik and his seemingly unstoppable new creation.",
+   "genres": [
+    "Komedie",
+    "Akční",
+    "Rodinný"
+   ],
+   "providers": []
+  },
+  {
+   "title": "Posvátný klenot",
+   "year": "2026",
+   "kind": "tv",
+   "src": "https://image.tmdb.org/t/p/original/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "V roce 1258 po téměř třiceti letech války proti Mongolům hrozí Korju porážka. Císař nařídí, aby byl nalezen posvátný klenot Avalókitéšvary. Elitní válečníci Jabjolčcho vyrážejí z Kangda a putují po vypleněné zemi a překročí Paktu-dagan, přičemž se vyhýbají mongolským vojákům. Když dorazí na pevninské Korjo, zjišťují, jak zpustošené je, a brzy se za nimi pustí nejstrašnější mongolská jednotka.",
+   "genres": [
+    "Drama",
+    "Action & Adventure"
+   ],
+   "providers": [
+    "Amazon Prime Video"
+   ],
+   "length": "1 řada",
+   "status": "Nový díl 12. prosince"
+  },
+  {
+   "title": "Resident Evil",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/tPawm1uKbzaRaOTOVkarY2sZxsz.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Kurýr Bryan se vydává doručit zásilku do Raccoon City – města, které se mezitím propadá do naprostého chaosu po úniku smrtícího viru. Jak se ulice zaplňují nakaženými a realita se mění v noční můru, Bryan je nucen bojovat o přežití, improvizovat s omezenými prostředky a čelit nejen hordám nemrtvých, ale i rozpadu společnosti kolem sebe. Izolovaný, bez pomoci a bez jasného vysvětlení toho, co se vlastně stalo, se postupně dostává hlouběji do centra katastrofy – a zjišťuje, že za nákazou stojí něco mnohem děsivějšího, než si dokázal představit.",
+   "genres": [
+    "Horor",
+    "Vědeckofantastický",
+    "Dobrodružný"
+   ],
+   "providers": [],
+   "rating": 7.5,
+   "length": "1 h 34 min"
   },
   {
    "title": "சீன்",
@@ -336,157 +467,38 @@
    "status": "Na Netflix"
   },
   {
-   "title": "Deník malého poseroutky: Výprava za teplem",
+   "title": "Godzilla Minus Zero",
    "year": "2026",
    "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg",
+   "src": "https://image.tmdb.org/t/p/original/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "With the stress of the holidays fast approaching, the Heffley family—to Greg's dismay—makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
+   "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
    "genres": [
-    "Animovaný",
-    "Komedie",
-    "Rodinný"
-   ],
-   "providers": [
-    "Disney Plus"
-   ],
-   "length": "1 h 14 min",
-   "status": "Na Disney Plus"
-  },
-  {
-   "title": "Pán prstenů: Prsteny moci",
-   "year": "2022",
-   "kind": "tv",
-   "src": "https://image.tmdb.org/t/p/original/i1phX1JpaqSnHBBGta6LBFYVCZq.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Začínáme dobou relativního míru a sledujeme společenství postav, které čelí znovuobjevení zla ve Středozemi. Od nejtemnějších hlubin Mlžných hor přes majestátní lesy Lindonu, dechberoucí ostrovní království Númenor, až po nejzazší kouty mapy, stvoří tato království a postavy dědictví, která přežívají ještě dlouho po jejich odchodu.",
-   "genres": [
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ],
-   "providers": [
-    "Amazon Prime Video",
-    "Oneplay"
-   ],
-   "rating": 7.2,
-   "length": "3 řady",
-   "status": "Na Amazon Prime Video"
-  },
-  {
-   "title": "Behemot!",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/VdVjxOpyQiHy62I271g6Acnotw.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
-   "genres": [
-    "Hudební",
-    "Drama"
+    "Vědeckofantastický",
+    "Horor",
+    "Akční"
    ],
    "providers": [],
-   "length": "2 h 7 min",
+   "rating": 7.6,
+   "length": "2 h 15 min",
    "status": "V kinech"
   },
   {
-   "title": "Šílená noc 2",
+   "title": "Street Fighter",
    "year": "2026",
    "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+   "src": "https://image.tmdb.org/t/p/original/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "Když Santa zapomene na pravý význam Vánoc, ocitne se uprostřed rušného nákupního centra, jehož komunita zoufale potřebuje jeho pomoc. Jenže jeho kouzla jsou pryč a na záchranu centra před bandou nebezpečných grázlů mu nezbývá mnoho času. Santa musí znovu najít víru v dobro a na poslední chvíli povolat posily od jediné osoby, se kterou si žádný padouch nechce zahrávat – paní Clausové.",
+   "overview": "Bývalá legenda bojových umění Ken Mastersprávě na vlastní kůži poznává, že světská sláva je fakt jen polní sláva, protože po letech vítězství, obdivu, bohatství, chlastu a holek, mu zbyl už jen ten chlast. Když mu tedy lehce záhadná Chun-Li nabídne, aby se zúčastnil připravovaného celosvětového turnaje těch největších ranařů, zatáhne rostoucí panděro a bez ohledu na možné důsledky s účastí souhlasí. Absence formy nebude jediným problémem, se kterým se bude Ken potýkat. Turnaje se totiž zúčastní i Ryu, jeho bývalý pokrevní bratr, se kterým se kdysi rozhádal. A to pořád není ta hlavní špatná zpráva. Organizátorovi turnaje nejde o ty nejkvalitnější sportovní výkony a korunovaci nejlepšího bojovníka, ale chce realizovat děsivě ďábelský plán, jenž mu při souhře okolností pomůže ovládnout celý svět. Před Kenem tak leží pořádná výzva a jestli v ní neuspěje, bude to pro všechny znamenat GAME OVER.",
    "genres": [
     "Akční",
-    "Komedie"
-   ],
-   "providers": [],
-   "rating": 6.6,
-   "length": "1 h 50 min",
-   "status": "V kinech"
-  },
-  {
-   "title": "Na Vánoce o den více",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/91wLJ3ma8ZoJL5pEjjUItJVHTte.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Mae uvízne ve vánoční časové smyčce. Aby dosáhla na vysněnou budoucnost, musí znovu prožívat rodinnou dovolenou a vyznat lásku muži, kterého celá léta tajně miluje.",
-   "genres": [
-    "Romantický",
-    "Komedie",
     "Fantasy"
    ],
-   "providers": [
-    "Netflix"
-   ],
-   "rating": 6.3,
-   "length": "1 h 47 min",
-   "status": "Na Netflix"
-  },
-  {
-   "title": "Fjord",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Mladá rumunsko-norská rodina Gheorgiových se usadí v odlehlé vesnici u norských fjordů, kde hledá nový začátek. Vřelé přijetí ze strany nových sousedů však naruší nečekané obvinění, jež rozvrátí její poklidný život. Rozbíhá se vyšetřování a soudní proces, který proti sobě staví tradiční rodinné hodnoty a přísná pravidla norského systému na ochranu dětí.",
-   "genres": [
-    "Drama"
-   ],
    "providers": [],
-   "rating": 7.3,
-   "length": "2 h 26 min"
-  },
-  {
-   "title": "NAZA",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
-   "genres": [
-    "Dokumentární"
-   ],
-   "providers": [],
-   "rating": 8.1,
-   "length": "1 h 17 min"
-  },
-  {
-   "title": "Vlkodlak",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/uE8hkVemHF0pd8D0bKRPQ5xg7AC.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Ve středověké Británii se mlhavou krajinou potuluje tajemná bytost, která mění místní folklór v děsivou realitu, zatímco vesničané čelí prastaré nadpřirozené hrozbě.",
-   "genres": [
-    "Horor",
-    "Drama",
-    "Mysteriózní"
-   ],
-   "providers": [],
+   "rating": 6.5,
    "length": "2 h 0 min"
-  },
-  {
-   "title": "Ježek Sonic 4",
-   "year": "2027",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/4Sh2c33WHf1KxX8UYuYLIroaVEv.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Just when life in Green Hills seems back to normal, a mysterious hammer-wielding hedgehog named Amy arrives to deliver a warning; Sonic's arch nemesis Dr. Robotnik is alive and planning to rewrite history in order to rule the world. Now it's up to Sonic and his friends, along with Shadow, to embark on a high-speed thrill ride through time to stop Robotnik and his seemingly unstoppable new creation.",
-   "genres": [
-    "Komedie",
-    "Akční",
-    "Rodinný"
-   ],
-   "providers": []
   },
   {
    "title": "Pýcha a předsudek",
@@ -504,27 +516,6 @@
    ],
    "length": "1 řada",
    "status": "Na Netflix"
-  },
-  {
-   "title": "Pochybná dohoda",
-   "year": "2024",
-   "kind": "tv",
-   "src": "https://image.tmdb.org/t/p/original/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Detektiv, který nyní v restauračních zařízeních na jihu Floridy provádí kontroly, je vtažen do světa hamižnosti a korupce poté, co při rybaření turista narazí na lidskou paži. A ano, bez opice to nebude.",
-   "genres": [
-    "Komedie",
-    "Krimi"
-   ],
-   "providers": [
-    "Apple TV",
-    "Canal+",
-    "Apple TV Amazon Channel"
-   ],
-   "rating": 7.2,
-   "length": "2 řady",
-   "status": "Nový díl 15. prosince"
   }
  ]
 }
