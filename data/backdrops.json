@@ -1,12 +1,12 @@
 {
  "source": "TMDB trending this week, streaming data by JustWatch. This product uses the TMDB API but is not endorsed or certified by TMDB.",
- "updated": "2026-12-22T11:39Z",
+ "updated": "2026-12-23T11:30Z",
  "items": [
   {
    "title": "Avengers: Doomsday",
    "year": "2026",
    "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+   "src": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg",
    "width": 3840,
    "height": 2160,
    "overview": "Oblíbení hrdinové ze tří odlišných vesmírů míří na smrtící střetný kurz a čelí existenční hrozbě, jakou dosud nepoznali.",
@@ -34,9 +34,26 @@
     "Akční"
    ],
    "providers": [],
-   "rating": 7.4,
+   "rating": 7.5,
    "length": "2 h 30 min",
    "status": "V kinech"
+  },
+  {
+   "title": "Další (ne)zdary Cliffa Boothe",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Píše se rok 1977 a Hollywood už není to, co býval. Zatímco kina po celém světě začínají ovládat vesmírné ságy a velkolepé blockbustery, Cliff Booth se pohybuje v mnohem špinavější realitě. Už to není jen kaskadér bez práce; stal se z něj muž, kterého studia volají, když mají problém, který policie nesmí vyřešit. Jako profesionální „fixer“ dostává Cliff zakázku, která ho zavede hluboko do podsvětí slunného Los Angeles. Musí vypátrat zmizelou herečku a přitom se proplétat mezi ambiciózními producenty, nebezpečnými gangy a stíny vlastní minulosti, která ho neustále dohání. V režii Davida Finchera a podle scénáře Quentina Tarantina přichází stylový kriminální thriller o muži, který s ledovým klidem a plechovkou piva v ruce uklidí jakýkoliv nepořádek. Ale v městě plném lží a neonů může být tentokrát i pro Cliffa Bootha cena za pravdu příliš vysoká.",
+   "genres": [
+    "Thriller",
+    "Komedie",
+    "Drama"
+   ],
+   "providers": [],
+   "rating": 7.6,
+   "length": "2 h 21 min"
   },
   {
    "title": "Ray Gunn",
@@ -45,7 +62,7 @@
    "src": "https://image.tmdb.org/t/p/original/ueQMi6C6NQjWiG9wXC1NvBKWOVi.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "V Metropii, obrovském městě v alternativní budoucnosti, jak ji viděli v roce 1939, se soukromý detektiv Raymond Gunn zaplete do případu, v němž figurují mimozemšťané, vražda a multimediální hvězda jménem Venus Nova.",
+   "overview": "V retrofuturistické Metropii se soukromý detektiv Raymond Gunn zaplete do případu, který se točí kolem vraždy, mimozemšťanů i multimediální hvězdy Venus Novy.",
    "genres": [
     "Animovaný",
     "Vědeckofantastický",
@@ -83,21 +100,21 @@
    "src": "https://image.tmdb.org/t/p/original/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
+   "overview": "Eşref Tek, který spolu se svým přítelem Kadirem uprchl před krvavým incidentem na Kypru, zakládá v Istanbulu tajné kasino s těmi nejvyššími sázkami. Jeho cílem je získat milion dolarů na koupi vzácného historického vozu – poslední připomínky jeho dětské lásky, Rüyi. Když se jeho cesty protnou se skupinou zvanou „Sirotci“ a do jeho života vstoupí Derin, dcera hazardního magnáta Tayfuna, která se do něj zamiluje, ocitá se Eşref uprostřed nelítostné války s temným istanbulským podsvětím.",
    "genres": [
     "Drama"
    ],
    "providers": [],
    "length": "1 řada",
-   "status": "Nový díl 22. prosince"
+   "status": "Nový díl 29. prosince"
   },
   {
    "title": "Kocour v klobouku",
    "year": "2026",
    "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/scN2AzJ9W0DaUcrid15OOJVOR0n.jpg",
+   "src": "https://image.tmdb.org/t/p/original/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
    "width": 3840,
-   "height": 2160,
+   "height": 2159,
    "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
    "genres": [
     "Animovaný",
@@ -105,8 +122,25 @@
     "Dobrodružný"
    ],
    "providers": [],
-   "rating": 7.1,
+   "rating": 7.0,
    "length": "1 h 48 min"
+  },
+  {
+   "title": "Club Kid",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/wHawyW3h0cN1l1QXqAuzMeaqJwI.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+   "genres": [
+    "Drama",
+    "Komedie"
+   ],
+   "providers": [],
+   "rating": 8.0,
+   "length": "2 h 2 min",
+   "status": "V kinech od 7. ledna"
   },
   {
    "title": "Odyssea",
@@ -138,9 +172,71 @@
     "Historický"
    ],
    "providers": [],
-   "rating": 8.0,
+   "rating": 8.1,
    "length": "2 h 8 min",
    "status": "V kinech"
+  },
+  {
+   "title": "12 12 12",
+   "year": "2026",
+   "kind": "tv",
+   "src": "https://image.tmdb.org/t/p/original/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Loupež se plánuje 12 měsíců, probíhá 12 hodin a zloděje, kterého nechytí do 12 dní, už nechytí nikdy. Ve třech strhujících časových rovinách se střetávají agent FBI a lupič z povolání a po celé Evropě rozehrávají smrtící hru na kočku a myš.",
+   "genres": [
+    "Action & Adventure",
+    "Krimi",
+    "Drama"
+   ],
+   "providers": [
+    "Apple TV",
+    "Apple TV Amazon Channel"
+   ],
+   "rating": 6.1,
+   "length": "1 řada",
+   "status": "Nový díl 24. prosince"
+  },
+  {
+   "title": "Frisco King",
+   "year": "2026",
+   "kind": "tv",
+   "src": "https://image.tmdb.org/t/p/original/6XqgGafxytktuDAdVBmDpJxzEnT.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Ostřílený bývalý trestanec dává dohromady skupinu výstředních parťáků a buduje v zámožném satelitním městečku Frisco v Texasu zločinecké impérium. (Prime Video)",
+   "genres": [
+    "Krimi",
+    "Drama",
+    "Komedie"
+   ],
+   "providers": [
+    "SkyShowtime",
+    "Sky Showtime Amazon Channel"
+   ],
+   "length": "1 řada",
+   "status": "Nový díl 25. prosince"
+  },
+  {
+   "title": "V temnotách",
+   "year": "2026",
+   "kind": "tv",
+   "src": "https://image.tmdb.org/t/p/original/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Oběť proslulého sériového vraha Jurka Waltera se nečekaně objeví živá. Detektiv Jonah Lynn závodí s časem, aby našel osobu, která se stále pohřešuje. Jeho chráněnka Saga Bauerová se v přestrojení vydává pro odpovědi přímo od vraha.",
+   "genres": [
+    "Krimi",
+    "Drama",
+    "Mysteriózní"
+   ],
+   "providers": [
+    "Apple TV",
+    "Apple TV Amazon Channel"
+   ],
+   "rating": 7.6,
+   "length": "1 řada",
+   "status": "Nový díl 24. prosince"
   },
   {
    "title": "Ve jménu jiného",
@@ -161,81 +257,6 @@
    "rating": 7.9,
    "length": "2 h 6 min",
    "status": "Na Netflix"
-  },
-  {
-   "title": "Frisco King",
-   "year": "2026",
-   "kind": "tv",
-   "src": "https://image.tmdb.org/t/p/original/6XqgGafxytktuDAdVBmDpJxzEnT.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-   "genres": [
-    "Krimi",
-    "Drama",
-    "Komedie"
-   ],
-   "providers": [
-    "Sky Showtime Amazon Channel"
-   ],
-   "length": "1 řada",
-   "status": "Nový díl 25. prosince"
-  },
-  {
-   "title": "Club Kid",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/wHawyW3h0cN1l1QXqAuzMeaqJwI.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-   "genres": [
-    "Komedie",
-    "Drama"
-   ],
-   "providers": [],
-   "rating": 7.9,
-   "length": "2 h 2 min",
-   "status": "V kinech od 7. ledna"
-  },
-  {
-   "title": "Papírový tygr",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
-   "genres": [
-    "Krimi",
-    "Drama",
-    "Thriller"
-   ],
-   "providers": [],
-   "rating": 7.0,
-   "length": "1 h 55 min",
-   "status": "V kinech od 7. ledna"
-  },
-  {
-   "title": "Král Tulsy",
-   "year": "2022",
-   "kind": "tv",
-   "src": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Děj se odehrává v současnosti a legendární mafián Dwight \"The General\" Manfredi je postaven před překvapivý úkol znovu usadit svou italskou mafiánskou rodinu do modernizovaného, přímočarého města Tulsa. Tam se Dwight setkává s překvapivými a nic netušícími postavami, které ho sledují na jeho netradiční cestě k moci.",
-   "genres": [
-    "Krimi",
-    "Drama",
-    "Komedie"
-   ],
-   "providers": [
-    "SkyShowtime",
-    "Sky Showtime Amazon Channel"
-   ],
-   "rating": 8.3,
-   "length": "4 řady",
-   "status": "Na SkyShowtime"
   },
   {
    "title": "Dexter: Vzkříšení",
@@ -259,75 +280,22 @@
    "status": "Nový díl 27. prosince"
   },
   {
-   "title": "Signál",
-   "year": "2016",
-   "kind": "tv",
-   "src": "https://image.tmdb.org/t/p/original/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
+   "title": "Papírový tygr",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "Dva detektivové si pomáhají v řešení odložených případů. Na tom by nebylo nic zvláštního, kdyby nekomunikovali skrze vysílačku a nedělilo je patnáct let…",
+   "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
    "genres": [
     "Krimi",
-    "Mysteriózní",
-    "Sci-Fi & Fantasy"
-   ],
-   "providers": [
-    "Amazon Prime Video",
-    "Oneplay"
-   ],
-   "rating": 8.1,
-   "length": "2 řady",
-   "status": "Nový díl 22. prosince"
-  },
-  {
-   "title": "Jumanji: Velký útěk",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/gLg4XJtL3SJES6kvPUhNCWfGdhG.jpg",
-   "width": 3840,
-   "height": 2159,
-   "overview": "Třetí díl nové série obrací pravidla slavného světa naruby. Zatímco v předchozích filmech byli hráči vtaženi do světa Jumanji, tentokrát se samotná hra vymkne kontrole a její džungle, monstra i legendární avatary vypustí přímo do skutečného světa. Doktor Smolder Bravestone, Ruby Roundhouseová, Profesor Oberon i Mouse Finbar se ocitají mimo herní hranice, jenže uvěznění v porouchaném „demo režimu“ rozpoutají kolem sebe naprostý chaos. Spencer a jeho přátelé proto musí znovu spojit síly a zastavit Jumanji dřív, než promění realitu ve své vlastní nebezpečné hřiště.",
-   "genres": [
-    "Dobrodružný",
-    "Komedie",
-    "Fantasy"
+    "Drama",
+    "Thriller"
    ],
    "providers": [],
-   "length": "2 h 1 min",
-   "status": "V kinech od 25. prosince"
-  },
-  {
-   "title": "Harry Potter",
-   "year": "2026",
-   "kind": "tv",
-   "src": "https://image.tmdb.org/t/p/original/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Na Harrym Potterovi není nic zvláštního – alespoň to vždycky říká jeho teta Petunie. V den svých 11. narozenin se Harrymu díky přijímacímu dopisu do Školy čar a kouzel v Bradavicích otevře skrytý svět: svět zábavy, přátelství a magie. S tímto novým dobrodružstvím však přichází i velké riziko, protože Harry je nucen čelit nebezpečnému nepříteli ze své minulosti.",
-   "genres": [
-    "Sci-Fi & Fantasy",
-    "Action & Adventure"
-   ],
-   "providers": [],
-   "length": "1 řada",
-   "status": "Nový díl 25. prosince"
-  },
-  {
-   "title": "Wildwood: Tajemství zakázaného lesa",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Poté, co jejího malého bratra unese hejno vran, vydává se paličatá Prue za jeho záchranou do neprostupné divočiny kousek za Portlandem. Spolu s neohrabaným, ale odvážným spolužákem Curtisem proniká do tajemného světa strážných orlů, divokých válečníků a mytických bytostí. Malý Mac se stal součástí plánů zlověstné královny, která kuje plány na zničení celého lesa. Aby se jí Prue dokázala postavit a svého brášku zachránit, musí v sobě najít sílu, o které neměla ani tušení. Ve hře není jen jeden lidský život, ale i osud celé země.",
-   "genres": [
-    "Animovaný",
-    "Fantasy",
-    "Dobrodružný"
-   ],
-   "providers": [],
-   "rating": 8.3,
-   "length": "2 h 12 min"
+   "rating": 7.1,
+   "length": "1 h 55 min",
+   "status": "V kinech od 7. ledna"
   },
   {
    "title": "Rámájana: Zrození legendy",
@@ -365,35 +333,6 @@
    "length": "1 h 49 min"
   },
   {
-   "title": "Avengers: Doomsday World Premiere",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/yFTlywWh3qYy3HiFajlKfUUJUWw.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, additional members of the all-star cast, and special guests as they assemble to celebrate the highly anticipated film. Tune in for epic arrivals, big surprises, and special moments that Marvel fans will be talking about as the Countdown to Doomsday continues.",
-   "genres": [],
-   "providers": [],
-   "length": "1 h 22 min"
-  },
-  {
-   "title": "Ebenezer: Vánoční koleda",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/fdOVxyNNL95SuI8BGaN6vudEuYX.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Ebenezer Scrooge (Johnny Depp) miluje jedinou věc na světě. Peníze. Naopak přímo nenávidí všechno, co mají rádi ti ostatní, například Vánoce. V období nejkrásnějších svátků v roce proto bývá velmi nevrlý a je lepší se mu vyhnout velkým obloukem. To bohužel nemůže udělat jeho upracovaný zaměstnanec Bob Cratchit (Rupert Grint), který by chtěl strávit svátky s rodinu, ale jak by mohl o něco takového vůbec požádat? Zkrátka, Ebenezer je zmetek, který dělá lidem ze života peklo a nijak se neznepokojuje tím, že by nějaké peklo mohlo čekat i na něj. Všechno změní jedna noc, ve které Ebenezera navštíví postupně čtyři duchové, kteří mu jeho budoucnost namalují v nepěkně temných barvách. Bude jen na něm, jestli se osudu vzepře a pokusí se být lepší. Aspoň trošičku.",
-   "genres": [
-    "Fantasy",
-    "Komedie"
-   ],
-   "providers": [],
-   "rating": 7.5,
-   "length": "1 h 55 min",
-   "status": "V kinech"
-  },
-  {
    "title": "Resident Evil",
    "year": "2026",
    "kind": "movie",
@@ -411,74 +350,126 @@
    "length": "1 h 34 min"
   },
   {
-   "title": "Poslední kapsář v New Yorku",
+   "title": "Wildwood: Tajemství zakázaného lesa",
    "year": "2026",
    "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
+   "src": "https://image.tmdb.org/t/p/original/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "Harry Lehman je stárnoucí kapsář, který se ve výrazně proměněném New Yorku živí svým řemeslem, jehož výnosy se však neustále snižují. Peněženky nacpané hotovostí nahradily kreditní karty, které lze snadno zablokovat, a Harry se snaží vyjít s penězi, zatímco se stará o svou postiženou manželku Rosie. Když nevědomky ukradne a prodá cenný USB flash disk, ocitne se Harry v závodě s časem – buď musí kořist vrátit, nebo čelit hněvu pomstychtivé zločinecké rodiny.",
+   "overview": "Poté, co jejího malého bratra unese hejno vran, vydává se paličatá Prue za jeho záchranou do neprostupné divočiny kousek za Portlandem. Spolu s neohrabaným, ale odvážným spolužákem Curtisem proniká do tajemného světa strážných orlů, divokých válečníků a mytických bytostí. Malý Mac se stal součástí plánů zlověstné královny, která kuje plány na zničení celého lesa. Aby se jí Prue dokázala postavit a svého brášku zachránit, musí v sobě najít sílu, o které neměla ani tušení. Ve hře není jen jeden lidský život, ale i osud celé země.",
    "genres": [
-    "Drama",
-    "Thriller",
-    "Krimi"
-   ],
-   "providers": [],
-   "rating": 7.1,
-   "length": "1 h 28 min",
-   "status": "V kinech od 25. prosince"
-  },
-  {
-   "title": "Špatný den",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Když vyčerpaná svobodná matka Joy slíbí své dceři Katie, že nezmešká její fotbalový zápas, rozhodně nepočítá s tím, že jí odtáhnou auto, během dialýzy dědy Pop Popa zlikviduje celé akvárium rybiček a čeká na ni obvinění z bankovní loupeže kvůli třiceti dolarům. A to je jen začátek nejšílenějšího dne jejího života.",
-   "genres": [
-    "Komedie"
-   ],
-   "providers": [
-    "Netflix"
-   ],
-   "rating": 6.2,
-   "length": "1 h 43 min",
-   "status": "Na Netflix"
-  },
-  {
-   "title": "Hunger Games: Úsvit sklizně",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Začíná Den sklizně padesátého ročníku Hladových her a všechny kraje Panemu svírá strach. Letos, bude do Kapitolu z každého kraje odveden dvojnásobný počet splátců. Haymitch Abernathy z Dvanáctého kraje touží po jediném – přežít den a vrátit se k milované dívce. Když ale mezi čtyřmi vybranými zazní jeho jméno, jeho sny se v jediném okamžiku rozplynou. Hry začínají – a Haymitch brzy pochopí, že nemá šanci vyhrát. Přesto se nehodlá vzdát. Dokáže svůj boj přenést až za hranice smrtící arény?.",
-   "genres": [
-    "Vědeckofantastický",
-    "Akční",
+    "Animovaný",
+    "Fantasy",
     "Dobrodružný"
    ],
    "providers": [],
-   "rating": 7.6,
-   "length": "2 h 39 min",
+   "rating": 8.3,
+   "length": "2 h 12 min"
+  },
+  {
+   "title": "Jumanji: Velký útěk",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/gLg4XJtL3SJES6kvPUhNCWfGdhG.jpg",
+   "width": 3840,
+   "height": 2159,
+   "overview": "Třetí díl nové série obrací pravidla slavného světa naruby. Zatímco v předchozích filmech byli hráči vtaženi do světa Jumanji, tentokrát se samotná hra vymkne kontrole a její džungle, monstra i legendární avatary vypustí přímo do skutečného světa. Doktor Smolder Bravestone, Ruby Roundhouseová, Profesor Oberon i Mouse Finbar se ocitají mimo herní hranice, jenže uvěznění v porouchaném „demo režimu“ rozpoutají kolem sebe naprostý chaos. Spencer a jeho přátelé proto musí znovu spojit síly a zastavit Jumanji dřív, než promění realitu ve své vlastní nebezpečné hřiště.",
+   "genres": [
+    "Dobrodružný",
+    "Komedie",
+    "Fantasy"
+   ],
+   "providers": [],
+   "length": "2 h 1 min",
    "status": "V kinech"
   },
   {
-   "title": "Batman: Knightfall Part 2: Knightquest",
+   "title": "Ebenezer: Vánoční koleda",
    "year": "2026",
    "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+   "src": "https://image.tmdb.org/t/p/original/fdOVxyNNL95SuI8BGaN6vudEuYX.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "Batman leží na zemi, poražen zlotřilým géniem Baneem. Bruce Wayne je ochrnutý od pasu dolů a nemůže dál působit jako Batman, a tak je třeba vybrat nového nástupce, který bude bránit Gotham City. Jean-Paul Valley, muž známý také jako Azrael, musí převzít roli Batmana. Budou však jeho násilnější metody stačit k tomu, aby zastavily Banea?",
+   "overview": "Ebenezer Scrooge (Johnny Depp) miluje jedinou věc na světě. Peníze. Naopak přímo nenávidí všechno, co mají rádi ti ostatní, například Vánoce. V období nejkrásnějších svátků v roce proto bývá velmi nevrlý a je lepší se mu vyhnout velkým obloukem. To bohužel nemůže udělat jeho upracovaný zaměstnanec Bob Cratchit (Rupert Grint), který by chtěl strávit svátky s rodinu, ale jak by mohl o něco takového vůbec požádat? Zkrátka, Ebenezer je zmetek, který dělá lidem ze života peklo a nijak se neznepokojuje tím, že by nějaké peklo mohlo čekat i na něj. Všechno změní jedna noc, ve které Ebenezera navštíví postupně čtyři duchové, kteří mu jeho budoucnost namalují v nepěkně temných barvách. Bude jen na něm, jestli se osudu vzepře a pokusí se být lepší. Aspoň trošičku.",
    "genres": [
-    "Animovaný",
-    "Akční",
-    "Dobrodružný"
+    "Fantasy",
+    "Komedie"
    ],
    "providers": [],
-   "length": "1 h 16 min"
+   "rating": 7.5,
+   "length": "1 h 55 min"
+  },
+  {
+   "title": "Král Tulsy",
+   "year": "2022",
+   "kind": "tv",
+   "src": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Děj se odehrává v současnosti a legendární mafián Dwight \"The General\" Manfredi je postaven před překvapivý úkol znovu usadit svou italskou mafiánskou rodinu do modernizovaného, přímočarého města Tulsa. Tam se Dwight setkává s překvapivými a nic netušícími postavami, které ho sledují na jeho netradiční cestě k moci.",
+   "genres": [
+    "Krimi",
+    "Drama",
+    "Komedie"
+   ],
+   "providers": [
+    "SkyShowtime",
+    "Sky Showtime Amazon Channel"
+   ],
+   "rating": 8.3,
+   "length": "4 řady",
+   "status": "Na SkyShowtime"
+  },
+  {
+   "title": "Signál",
+   "year": "2016",
+   "kind": "tv",
+   "src": "https://image.tmdb.org/t/p/original/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Dva detektivové si pomáhají v řešení odložených případů. Na tom by nebylo nic zvláštního, kdyby nekomunikovali skrze vysílačku a nedělilo je patnáct let…",
+   "genres": [
+    "Krimi",
+    "Mysteriózní",
+    "Sci-Fi & Fantasy"
+   ],
+   "providers": [
+    "Amazon Prime Video",
+    "Oneplay"
+   ],
+   "rating": 8.1,
+   "length": "2 řady",
+   "status": "Nový díl 28. prosince"
+  },
+  {
+   "title": "Avengers: Doomsday World Premiere",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/yFTlywWh3qYy3HiFajlKfUUJUWw.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, additional members of the all-star cast, and special guests as they assemble to celebrate the highly anticipated film. Tune in for epic arrivals, big surprises, and special moments that Marvel fans will be talking about as the Countdown to Doomsday continues.",
+   "genres": [],
+   "providers": [],
+   "length": "1 h 22 min"
+  },
+  {
+   "title": "Maxton Hall: Svět mezi námi",
+   "year": "2024",
+   "kind": "tv",
+   "src": "https://image.tmdb.org/t/p/original/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Ruby se stane svědkem bulvární události na soukromé škole Maxton Hall. Arogantní dědic milionáře, James Beaufort, musí rychle vyřešit, jak charismatickou, inteligentní studentku umlčet. Jejich hádka zároveň zažehne i jiskru.",
+   "genres": [
+    "Drama"
+   ],
+   "providers": [
+    "Amazon Prime Video"
+   ],
+   "rating": 8.3,
+   "length": "3 řady",
+   "status": "Nový díl 23. prosince"
   },
   {
    "title": "Unesená loupež 2",
@@ -499,6 +490,42 @@
    "status": "Na Netflix"
   },
   {
+   "title": "Poslední kapsář v New Yorku",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Harry Lehman je stárnoucí kapsář, který se ve výrazně proměněném New Yorku živí svým řemeslem, jehož výnosy se však neustále snižují. Peněženky nacpané hotovostí nahradily kreditní karty, které lze snadno zablokovat, a Harry se snaží vyjít s penězi, zatímco se stará o svou postiženou manželku Rosie. Když nevědomky ukradne a prodá cenný USB flash disk, ocitne se Harry v závodě s časem – buď musí kořist vrátit, nebo čelit hněvu pomstychtivé zločinecké rodiny.",
+   "genres": [
+    "Drama",
+    "Thriller",
+    "Krimi"
+   ],
+   "providers": [],
+   "rating": 7.1,
+   "length": "1 h 28 min",
+   "status": "V kinech"
+  },
+  {
+   "title": "Hunger Games: Úsvit sklizně",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Začíná Den sklizně padesátého ročníku Hladových her a všechny kraje Panemu svírá strach. Letos, bude do Kapitolu z každého kraje odveden dvojnásobný počet splátců. Haymitch Abernathy z Dvanáctého kraje touží po jediném – přežít den a vrátit se k milované dívce. Když ale mezi čtyřmi vybranými zazní jeho jméno, jeho sny se v jediném okamžiku rozplynou. Hry začínají – a Haymitch brzy pochopí, že nemá šanci vyhrát. Přesto se nehodlá vzdát. Dokáže svůj boj přenést až za hranice smrtící arény?.",
+   "genres": [
+    "Vědeckofantastický",
+    "Akční",
+    "Dobrodružný"
+   ],
+   "providers": [],
+   "rating": 7.6,
+   "length": "2 h 39 min",
+   "status": "V kinech"
+  },
+  {
    "title": "Vlkodlak",
    "year": "2026",
    "kind": "movie",
@@ -512,22 +539,6 @@
    "providers": [],
    "length": "2 h 0 min",
    "status": "V kinech od 7. ledna"
-  },
-  {
-   "title": "Posedlost",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Bear je mladý kluk, jehož láska ke kolegyni Nikki je stejně intenzivní jako jeho neschopnost pozvat ji na rande. Zoufalí lidé dělají zoufalé věci, a tak si Bear ve starožitnictví koupí pofidérní hračku, která mu podle návodu může splnit jedno přání. A to jakékoli. Mladík o tom svém nemusí dlouho přemýšlet. Chce, aby ho Nikki milovala. Výsledek se dostaví prakticky okamžitě. Nikki je do Beara zamilovaná. Až tak šíleně, že je to nebezpečné a Bearovi to začne překážet. Čím více mu to vadí, tím chladnější jsou jeho city vůči Nikki. Ale Nikki je do něj stále blázen. A jako blázen se pro všechnu tu milostnou nerovnováhu začíná i chovat. Mírně vyděšený Bear by rád své přání reklamoval, jenže majitel obchodu, ve kterém „nástroj na přání“ koupil, mu moc nepomůže – respektive mu dá radu, kterou nechtěl slyšet. Kouzlo přání může ukončit pouze smrt, nejlépe ta jeho.",
-   "genres": [
-    "Horor",
-    "Thriller"
-   ],
-   "providers": [],
-   "rating": 8.1,
-   "length": "1 h 49 min"
   }
  ]
 }
