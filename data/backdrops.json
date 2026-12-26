@@ -1,6 +1,6 @@
 {
  "source": "TMDB trending this week, streaming data by JustWatch. This product uses the TMDB API but is not endorsed or certified by TMDB.",
- "updated": "2026-12-25T11:34Z",
+ "updated": "2026-12-26T10:59Z",
  "items": [
   {
    "title": "Avengers: Doomsday",
@@ -24,7 +24,7 @@
    "title": "Harry Potter",
    "year": "2026",
    "kind": "tv",
-   "src": "https://image.tmdb.org/t/p/original/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg",
+   "src": "https://image.tmdb.org/t/p/original/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
    "width": 3840,
    "height": 2160,
    "overview": "Na Harrym Potterovi není nic zvláštního – alespoň to vždycky říká jeho teta Petunie. V den svých 11. narozenin se Harrymu díky přijímacímu dopisu do Školy čar a kouzel v Bradavicích otevře skrytý svět: svět zábavy, přátelství a magie. S tímto novým dobrodružstvím však přichází i velké riziko, protože Harry je nucen čelit nebezpečnému nepříteli ze své minulosti.",
@@ -33,8 +33,9 @@
     "Action & Adventure"
    ],
    "providers": [],
+   "rating": 7.3,
    "length": "1 řada",
-   "status": "Nový díl 25. prosince"
+   "status": "Nový díl 3. ledna"
   },
   {
    "title": "Duna: Část třetí",
@@ -95,6 +96,22 @@
    "status": "Na Netflix"
   },
   {
+   "title": "Ghost Soldier",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Henry \"Fitz\" Fitzgerald strávil roky tiše mimo dosah, skrýval se před několika lidmi, o kterých něco ví. Když však mocná zahraniční korporace vtrhne do jeho rodného města, aby zabrala pozemky jeho sousedů kvůli obrovskému výdělku, Fitz je nucen odhalit, kdo skutečně je: bývalý voják speciálních sil a vývojář pokročilých zbraní. Vyzbrojen experimentální technologií, smrtícími bojovými schopnostmi a neochvějným kodexem spravedlnosti, Fitz vede sólovou válku proti nepříteli, který ho nikdy neviděl přijít.",
+   "genres": [
+    "Akční",
+    "Thriller"
+   ],
+   "providers": [],
+   "rating": 8.2,
+   "length": "1 h 30 min"
+  },
+  {
    "title": "Spider-Man: Zbrusu nový den",
    "year": "2026",
    "kind": "movie",
@@ -113,22 +130,6 @@
    "status": "V kinech"
   },
   {
-   "title": "किंग",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/fpuW1P1myNIM4uRfyfgS8JEfLbi.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-   "genres": [
-    "Akční",
-    "Thriller"
-   ],
-   "providers": [],
-   "length": "3 h 17 min",
-   "status": "V kinech"
-  },
-  {
    "title": "Odyssea",
    "year": "2026",
    "kind": "movie",
@@ -144,6 +145,22 @@
    "providers": [],
    "rating": 8.0,
    "length": "2 h 52 min"
+  },
+  {
+   "title": "किंग",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/fpuW1P1myNIM4uRfyfgS8JEfLbi.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+   "genres": [
+    "Akční",
+    "Thriller"
+   ],
+   "providers": [],
+   "length": "3 h 17 min",
+   "status": "V kinech"
   },
   {
    "title": "Dexter: Vzkříšení",
@@ -167,23 +184,6 @@
    "status": "Nový díl 27. prosince"
   },
   {
-   "title": "Club Kid",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-   "genres": [
-    "Drama",
-    "Komedie"
-   ],
-   "providers": [],
-   "rating": 7.9,
-   "length": "2 h 2 min",
-   "status": "V kinech od 7. ledna"
-  },
-  {
    "title": "Kocour v klobouku",
    "year": "2026",
    "kind": "movie",
@@ -197,43 +197,25 @@
     "Dobrodružný"
    ],
    "providers": [],
-   "rating": 7.1,
+   "rating": 7.0,
    "length": "1 h 48 min"
   },
   {
-   "title": "Eşref Tek",
+   "title": "Jumanji: Velký útěk",
    "year": "2026",
-   "kind": "tv",
-   "src": "https://image.tmdb.org/t/p/original/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/a8xudyesPoFALJ7l56MY27MJivu.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "Eşref Tek, který spolu se svým přítelem Kadirem uprchl před krvavým incidentem na Kypru, zakládá v Istanbulu tajné kasino s těmi nejvyššími sázkami. Jeho cílem je získat milion dolarů na koupi vzácného historického vozu – poslední připomínky jeho dětské lásky, Rüyi. Když se jeho cesty protnou se skupinou zvanou „Sirotci“ a do jeho života vstoupí Derin, dcera hazardního magnáta Tayfuna, která se do něj zamiluje, ocitá se Eşref uprostřed nelítostné války s temným istanbulským podsvětím.",
+   "overview": "Třetí díl nové série obrací pravidla slavného světa naruby. Zatímco v předchozích filmech byli hráči vtaženi do světa Jumanji, tentokrát se samotná hra vymkne kontrole a její džungle, monstra i legendární avatary vypustí přímo do skutečného světa. Doktor Smolder Bravestone, Ruby Roundhouseová, Profesor Oberon i Mouse Finbar se ocitají mimo herní hranice, jenže uvěznění v porouchaném „demo režimu“ rozpoutají kolem sebe naprostý chaos. Spencer a jeho přátelé proto musí znovu spojit síly a zastavit Jumanji dřív, než promění realitu ve své vlastní nebezpečné hřiště.",
    "genres": [
-    "Drama"
+    "Dobrodružný",
+    "Komedie",
+    "Fantasy"
    ],
    "providers": [],
-   "rating": 8.8,
-   "length": "1 řada",
-   "status": "Nový díl 29. prosince"
-  },
-  {
-   "title": "Emily in Paris",
-   "year": "2020",
-   "kind": "tv",
-   "src": "https://image.tmdb.org/t/p/original/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Nové vášně, nová móda i nová Emily? Americká marketérka, která má kuráže na rozdávání, nastoupí do vysněné práce v Paříži, kde může konečně roztáhnout křídla.",
-   "genres": [
-    "Drama",
-    "Komedie"
-   ],
-   "providers": [
-    "Netflix"
-   ],
-   "rating": 7.5,
-   "length": "6 řad",
-   "status": "Na Netflix"
+   "length": "2 h 1 min",
+   "status": "V kinech"
   },
   {
    "title": "Frisco King",
@@ -253,7 +235,55 @@
     "Sky Showtime Amazon Channel"
    ],
    "length": "1 řada",
-   "status": "Nový díl 25. prosince"
+   "status": "Nový díl 1. ledna"
+  },
+  {
+   "title": "Vlkodlak",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/rLoTnEUmQOuT4Kt7BiqQfhjsMUd.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Děsivý příběh o oddanosti, zatracení a ďáblu, který se skrývá v člověku.",
+   "genres": [
+    "Horor"
+   ],
+   "providers": [],
+   "length": "2 h 0 min",
+   "status": "V kinech od 7. ledna"
+  },
+  {
+   "title": "Club Kid",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+   "genres": [
+    "Drama",
+    "Komedie"
+   ],
+   "providers": [],
+   "rating": 7.9,
+   "length": "2 h 2 min",
+   "status": "V kinech od 7. ledna"
+  },
+  {
+   "title": "Eşref Tek",
+   "year": "2026",
+   "kind": "tv",
+   "src": "https://image.tmdb.org/t/p/original/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Eşref Tek, který spolu se svým přítelem Kadirem uprchl před krvavým incidentem na Kypru, zakládá v Istanbulu tajné kasino s těmi nejvyššími sázkami. Jeho cílem je získat milion dolarů na koupi vzácného historického vozu – poslední připomínky jeho dětské lásky, Rüyi. Když se jeho cesty protnou se skupinou zvanou „Sirotci“ a do jeho života vstoupí Derin, dcera hazardního magnáta Tayfuna, která se do něj zamiluje, ocitá se Eşref uprostřed nelítostné války s temným istanbulským podsvětím.",
+   "genres": [
+    "Drama"
+   ],
+   "providers": [],
+   "rating": 8.8,
+   "length": "1 řada",
+   "status": "Nový díl 29. prosince"
   },
   {
    "title": "Wildwood: Tajemství zakázaného lesa",
@@ -273,21 +303,38 @@
    "length": "2 h 12 min"
   },
   {
-   "title": "Jumanji: Velký útěk",
+   "title": "Já, Rocky",
    "year": "2026",
    "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+   "src": "https://image.tmdb.org/t/p/original/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "Třetí díl nové série obrací pravidla slavného světa naruby. Zatímco v předchozích filmech byli hráči vtaženi do světa Jumanji, tentokrát se samotná hra vymkne kontrole a její džungle, monstra i legendární avatary vypustí přímo do skutečného světa. Doktor Smolder Bravestone, Ruby Roundhouseová, Profesor Oberon i Mouse Finbar se ocitají mimo herní hranice, jenže uvěznění v porouchaném „demo režimu“ rozpoutají kolem sebe naprostý chaos. Spencer a jeho přátelé proto musí znovu spojit síly a zastavit Jumanji dřív, než promění realitu ve své vlastní nebezpečné hřiště.",
+   "overview": "Neúspěšný herec s částečně ochrnutým obličejem a vadou řeči napíše scénář, o který má zájem velké filmové studio, on však odmítá jej prodat, pokud nebude moci hrát hlavní roli. Odmítne nabídku, která by mu přinesla jmění, a místo toho pracuje za almužnu, aby se film natočil s ním v hlavní roli.",
    "genres": [
-    "Dobrodružný",
-    "Komedie",
-    "Fantasy"
+    "Drama",
+    "Historický"
    ],
    "providers": [],
-   "length": "2 h 1 min",
+   "rating": 8.1,
+   "length": "2 h 8 min",
    "status": "V kinech"
+  },
+  {
+   "title": "Resident Evil",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Kurýr Bryan se vydává doručit zásilku do Raccoon City – města, které se mezitím propadá do naprostého chaosu po úniku smrtícího viru. Jak se ulice zaplňují nakaženými a realita se mění v noční můru, Bryan je nucen bojovat o přežití, improvizovat s omezenými prostředky a čelit nejen hordám nemrtvých, ale i rozpadu společnosti kolem sebe. Izolovaný, bez pomoci a bez jasného vysvětlení toho, co se vlastně stalo, se postupně dostává hlouběji do centra katastrofy – a zjišťuje, že za nákazou stojí něco mnohem děsivějšího, než si dokázal představit.",
+   "genres": [
+    "Horor",
+    "Vědeckofantastický",
+    "Dobrodružný"
+   ],
+   "providers": [],
+   "rating": 7.5,
+   "length": "1 h 34 min"
   },
   {
    "title": "Ve jménu jiného",
@@ -310,20 +357,73 @@
    "status": "Na Netflix"
   },
   {
-   "title": "Já, Rocky",
+   "title": "12 12 12",
    "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+   "kind": "tv",
+   "src": "https://image.tmdb.org/t/p/original/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "Neúspěšný herec s částečně ochrnutým obličejem a vadou řeči napíše scénář, o který má zájem velké filmové studio, on však odmítá jej prodat, pokud nebude moci hrát hlavní roli. Odmítne nabídku, která by mu přinesla jmění, a místo toho pracuje za almužnu, aby se film natočil s ním v hlavní roli.",
+   "overview": "Loupež se plánuje 12 měsíců, probíhá 12 hodin a zloděje, kterého nechytí do 12 dní, už nechytí nikdy. Ve třech strhujících časových rovinách se střetávají agent FBI a lupič z povolání a po celé Evropě rozehrávají smrtící hru na kočku a myš.",
    "genres": [
-    "Drama",
-    "Historický"
+    "Action & Adventure",
+    "Krimi",
+    "Drama"
+   ],
+   "providers": [
+    "Apple TV",
+    "Apple TV Amazon Channel"
+   ],
+   "rating": 6.1,
+   "length": "1 řada",
+   "status": "Na Apple TV"
+  },
+  {
+   "title": "너의 그라운드",
+   "year": "2026",
+   "kind": "tv",
+   "src": "https://image.tmdb.org/t/p/original/u6lLmH2AyIHhi2gRS7eOoYAbMF7.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "An ace baseball pitcher struggles to return after an accident – can a lawyer who had a crush on him in school help him find his spark again?",
+   "genres": [
+    "Drama"
+   ],
+   "providers": [],
+   "length": "1 řada",
+   "status": "Nový díl 26. prosince"
+  },
+  {
+   "title": "Posedlost",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Bear je mladý kluk, jehož láska ke kolegyni Nikki je stejně intenzivní jako jeho neschopnost pozvat ji na rande. Zoufalí lidé dělají zoufalé věci, a tak si Bear ve starožitnictví koupí pofidérní hračku, která mu podle návodu může splnit jedno přání. A to jakékoli. Mladík o tom svém nemusí dlouho přemýšlet. Chce, aby ho Nikki milovala. Výsledek se dostaví prakticky okamžitě. Nikki je do Beara zamilovaná. Až tak šíleně, že je to nebezpečné a Bearovi to začne překážet. Čím více mu to vadí, tím chladnější jsou jeho city vůči Nikki. Ale Nikki je do něj stále blázen. A jako blázen se pro všechnu tu milostnou nerovnováhu začíná i chovat. Mírně vyděšený Bear by rád své přání reklamoval, jenže majitel obchodu, ve kterém „nástroj na přání“ koupil, mu moc nepomůže – respektive mu dá radu, kterou nechtěl slyšet. Kouzlo přání může ukončit pouze smrt, nejlépe ta jeho.",
+   "genres": [
+    "Horor",
+    "Thriller"
    ],
    "providers": [],
    "rating": 8.1,
-   "length": "2 h 8 min",
+   "length": "1 h 49 min"
+  },
+  {
+   "title": "Rámájana: Zrození legendy",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/38tpY7awJvWRyVzmNezmFXbsKZY.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Starodávný epos vypráví o mladém princi a princezně, jejichž sňatek a následné vyhnanství znamenají začátek legendární cesty. Jejich příběh o lásce, povinnosti a osudu připravuje půdu pro ještě větší výzvy, které je čekají.",
+   "genres": [
+    "Akční",
+    "Dobrodružný",
+    "Fantasy"
+   ],
+   "providers": [],
+   "rating": 7.4,
+   "length": "2 h 47 min",
    "status": "V kinech"
   },
   {
@@ -342,48 +442,6 @@
    "providers": [],
    "rating": 7.7,
    "length": "1 h 49 min"
-  },
-  {
-   "title": "12 12 12",
-   "year": "2026",
-   "kind": "tv",
-   "src": "https://image.tmdb.org/t/p/original/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Loupež se plánuje 12 měsíců, probíhá 12 hodin a zloděje, kterého nechytí do 12 dní, už nechytí nikdy. Ve třech strhujících časových rovinách se střetávají agent FBI a lupič z povolání a po celé Evropě rozehrávají smrtící hru na kočku a myš.",
-   "genres": [
-    "Action & Adventure",
-    "Krimi",
-    "Drama"
-   ],
-   "providers": [
-    "Apple TV",
-    "Apple TV Amazon Channel"
-   ],
-   "rating": 6.2,
-   "length": "1 řada",
-   "status": "Na Apple TV"
-  },
-  {
-   "title": "Král Tulsy",
-   "year": "2022",
-   "kind": "tv",
-   "src": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Děj se odehrává v současnosti a legendární mafián Dwight \"The General\" Manfredi je postaven před překvapivý úkol znovu usadit svou italskou mafiánskou rodinu do modernizovaného, přímočarého města Tulsa. Tam se Dwight setkává s překvapivými a nic netušícími postavami, které ho sledují na jeho netradiční cestě k moci.",
-   "genres": [
-    "Krimi",
-    "Drama",
-    "Komedie"
-   ],
-   "providers": [
-    "SkyShowtime",
-    "Sky Showtime Amazon Channel"
-   ],
-   "rating": 8.3,
-   "length": "4 řady",
-   "status": "Na SkyShowtime"
   },
   {
    "title": "V temnotách",
@@ -407,36 +465,38 @@
    "status": "Na Apple TV"
   },
   {
-   "title": "Rámájana: Zrození legendy",
+   "title": "Digger",
    "year": "2026",
    "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/38tpY7awJvWRyVzmNezmFXbsKZY.jpg",
+   "src": "https://image.tmdb.org/t/p/original/u3EtxdmZeiliW98c5Oegk5LIGZa.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "Starodávný epos vypráví o mladém princi a princezně, jejichž sňatek a následné vyhnanství znamenají začátek legendární cesty. Jejich příběh o lásce, povinnosti a osudu připravuje půdu pro ještě větší výzvy, které je čekají.",
+   "overview": "Nejmocnější muž světa se vydává na zběsilou misi, aby dokázal, že je spasitelem lidstva, než katastrofa, kterou způsobil, zničí vše.",
    "genres": [
-    "Akční",
-    "Dobrodružný",
-    "Fantasy"
+    "Komedie",
+    "Drama",
+    "Vědeckofantastický"
    ],
    "providers": [],
    "rating": 7.4,
-   "length": "2 h 47 min",
-   "status": "V kinech"
+   "length": "2 h 9 min"
   },
   {
-   "title": "Vlkodlak",
+   "title": "Papírový tygr",
    "year": "2026",
    "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/rLoTnEUmQOuT4Kt7BiqQfhjsMUd.jpg",
+   "src": "https://image.tmdb.org/t/p/original/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "Děsivý příběh o oddanosti, zatracení a ďáblu, který se skrývá v člověku.",
+   "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
    "genres": [
-    "Horor"
+    "Krimi",
+    "Drama",
+    "Thriller"
    ],
    "providers": [],
-   "length": "2 h 0 min",
+   "rating": 7.1,
+   "length": "1 h 55 min",
    "status": "V kinech od 7. ledna"
   },
   {
@@ -476,74 +536,6 @@
    "providers": [],
    "length": "1 h 36 min",
    "status": "V kinech"
-  },
-  {
-   "title": "Posedlost",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Bear je mladý kluk, jehož láska ke kolegyni Nikki je stejně intenzivní jako jeho neschopnost pozvat ji na rande. Zoufalí lidé dělají zoufalé věci, a tak si Bear ve starožitnictví koupí pofidérní hračku, která mu podle návodu může splnit jedno přání. A to jakékoli. Mladík o tom svém nemusí dlouho přemýšlet. Chce, aby ho Nikki milovala. Výsledek se dostaví prakticky okamžitě. Nikki je do Beara zamilovaná. Až tak šíleně, že je to nebezpečné a Bearovi to začne překážet. Čím více mu to vadí, tím chladnější jsou jeho city vůči Nikki. Ale Nikki je do něj stále blázen. A jako blázen se pro všechnu tu milostnou nerovnováhu začíná i chovat. Mírně vyděšený Bear by rád své přání reklamoval, jenže majitel obchodu, ve kterém „nástroj na přání“ koupil, mu moc nepomůže – respektive mu dá radu, kterou nechtěl slyšet. Kouzlo přání může ukončit pouze smrt, nejlépe ta jeho.",
-   "genres": [
-    "Horor",
-    "Thriller"
-   ],
-   "providers": [],
-   "rating": 8.1,
-   "length": "1 h 49 min"
-  },
-  {
-   "title": "Ebenezer: Vánoční koleda",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/fdOVxyNNL95SuI8BGaN6vudEuYX.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Ebenezer Scrooge (Johnny Depp) miluje jedinou věc na světě. Peníze. Naopak přímo nenávidí všechno, co mají rádi ti ostatní, například Vánoce. V období nejkrásnějších svátků v roce proto bývá velmi nevrlý a je lepší se mu vyhnout velkým obloukem. To bohužel nemůže udělat jeho upracovaný zaměstnanec Bob Cratchit (Rupert Grint), který by chtěl strávit svátky s rodinu, ale jak by mohl o něco takového vůbec požádat? Zkrátka, Ebenezer je zmetek, který dělá lidem ze života peklo a nijak se neznepokojuje tím, že by nějaké peklo mohlo čekat i na něj. Všechno změní jedna noc, ve které Ebenezera navštíví postupně čtyři duchové, kteří mu jeho budoucnost namalují v nepěkně temných barvách. Bude jen na něm, jestli se osudu vzepře a pokusí se být lepší. Aspoň trošičku.",
-   "genres": [
-    "Fantasy",
-    "Komedie"
-   ],
-   "providers": [],
-   "rating": 7.5,
-   "length": "1 h 55 min"
-  },
-  {
-   "title": "Hunger Games: Úsvit sklizně",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Začíná Den sklizně padesátého ročníku Hladových her a všechny kraje Panemu svírá strach. Letos, bude do Kapitolu z každého kraje odveden dvojnásobný počet splátců. Haymitch Abernathy z Dvanáctého kraje touží po jediném – přežít den a vrátit se k milované dívce. Když ale mezi čtyřmi vybranými zazní jeho jméno, jeho sny se v jediném okamžiku rozplynou. Hry začínají – a Haymitch brzy pochopí, že nemá šanci vyhrát. Přesto se nehodlá vzdát. Dokáže svůj boj přenést až za hranice smrtící arény?.",
-   "genres": [
-    "Vědeckofantastický",
-    "Akční",
-    "Dobrodružný"
-   ],
-   "providers": [],
-   "rating": 7.6,
-   "length": "2 h 39 min",
-   "status": "V kinech"
-  },
-  {
-   "title": "Papírový tygr",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
-   "genres": [
-    "Krimi",
-    "Drama",
-    "Thriller"
-   ],
-   "providers": [],
-   "rating": 7.1,
-   "length": "1 h 55 min",
-   "status": "V kinech od 7. ledna"
   }
  ]
 }
