@@ -1,7 +1,25 @@
 {
  "source": "TMDB trending this week, streaming data by JustWatch. This product uses the TMDB API but is not endorsed or certified by TMDB.",
- "updated": "2026-12-29T12:36Z",
+ "updated": "2026-12-30T11:55Z",
  "items": [
+  {
+   "title": "Avengers: Doomsday",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Oblíbení hrdinové ze tří odlišných vesmírů míří na smrtící střetný kurz a čelí existenční hrozbě, jakou dosud nepoznali.",
+   "genres": [
+    "Vědeckofantastický",
+    "Akční",
+    "Dobrodružný"
+   ],
+   "providers": [],
+   "rating": 6.5,
+   "length": "2 h 30 min",
+   "status": "V kinech"
+  },
   {
    "title": "Harry Potter",
    "year": "2026",
@@ -20,24 +38,6 @@
    "rating": 7.9,
    "length": "1 řada",
    "status": "Nový díl 3. ledna"
-  },
-  {
-   "title": "Avengers: Doomsday",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Oblíbení hrdinové ze tří odlišných vesmírů míří na smrtící střetný kurz a čelí existenční hrozbě, jakou dosud nepoznali.",
-   "genres": [
-    "Vědeckofantastický",
-    "Akční",
-    "Dobrodružný"
-   ],
-   "providers": [],
-   "rating": 6.5,
-   "length": "2 h 30 min",
-   "status": "V kinech"
   },
   {
    "title": "Duna: Část třetí",
@@ -61,7 +61,7 @@
    "title": "Hunger Games: Úsvit sklizně",
    "year": "2026",
    "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg",
+   "src": "https://image.tmdb.org/t/p/original/tiSGcP36GfjqEcyAO9nY4xJvlB1.jpg",
    "width": 3840,
    "height": 2160,
    "overview": "Začíná Den sklizně padesátého ročníku Hladových her a všechny kraje Panemu svírá strach. Letos, bude do Kapitolu z každého kraje odveden dvojnásobný počet splátců. Haymitch Abernathy z Dvanáctého kraje touží po jediném – přežít den a vrátit se k milované dívce. Když ale mezi čtyřmi vybranými zazní jeho jméno, jeho sny se v jediném okamžiku rozplynou. Hry začínají – a Haymitch brzy pochopí, že nemá šanci vyhrát. Přesto se nehodlá vzdát. Dokáže svůj boj přenést až za hranice smrtící arény?.",
@@ -72,8 +72,7 @@
    ],
    "providers": [],
    "rating": 7.6,
-   "length": "2 h 39 min",
-   "status": "V kinech"
+   "length": "2 h 39 min"
   },
   {
    "title": "Digger",
@@ -127,40 +126,6 @@
    "status": "Na Netflix"
   },
   {
-   "title": "Neviditelný voják",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Henry \"Fitz\" Fitzgerald strávil roky tiše mimo dosah, skrýval se před několika lidmi, o kterých něco ví. Když však mocná zahraniční korporace vtrhne do jeho rodného města, aby zabrala pozemky jeho sousedů kvůli obrovskému výdělku, Fitz je nucen odhalit, kdo skutečně je: bývalý voják speciálních sil a vývojář pokročilých zbraní. Vyzbrojen experimentální technologií, smrtícími bojovými schopnostmi a neochvějným kodexem spravedlnosti, Fitz vede sólovou válku proti nepříteli, který ho nikdy neviděl přijít.",
-   "genres": [
-    "Akční",
-    "Thriller"
-   ],
-   "providers": [],
-   "rating": 7.7,
-   "length": "1 h 30 min"
-  },
-  {
-   "title": "Spider-Man: Zbrusu nový den",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Peter Parker dnes žije osamělý život. Jeho oběť pro záchranu multivesmíru jej vymazala z paměti a srdcí nejbližších přátel, a tak se z něj stal Spider-Man na plný úvazek. Ochrana města si však vybírá svoji daň a Petr čelí nečekaným fyzickým následkům. Zatímco bojuje o holý život, ve městě se vynořuje temná hrozba s nevídanou mocí. Dokáže Peter zachránit New York, když riskuje, že ztratí i to poslední, co mu zbylo – sama sebe?",
-   "genres": [
-    "Vědeckofantastický",
-    "Akční",
-    "Dobrodružný"
-   ],
-   "providers": [],
-   "rating": 8.4,
-   "length": "2 h 25 min",
-   "status": "V kinech"
-  },
-  {
    "title": "Odyssea",
    "year": "2026",
    "kind": "movie",
@@ -176,6 +141,57 @@
    "providers": [],
    "rating": 8.0,
    "length": "2 h 52 min"
+  },
+  {
+   "title": "Spider-Man: Zbrusu nový den",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Peter Parker dnes žije osamělý život. Jeho oběť pro záchranu multivesmíru jej vymazala z paměti a srdcí nejbližších přátel, a tak se z něj stal Spider-Man na plný úvazek. Ochrana města si však vybírá svoji daň a Petr čelí nečekaným fyzickým následkům. Zatímco bojuje o holý život, ve městě se vynořuje temná hrozba s nevídanou mocí. Dokáže Peter zachránit New York, když riskuje, že ztratí i to poslední, co mu zbylo – sama sebe?",
+   "genres": [
+    "Vědeckofantastický",
+    "Akční",
+    "Dobrodružný"
+   ],
+   "providers": [],
+   "rating": 8.4,
+   "length": "2 h 25 min",
+   "status": "V kinech"
+  },
+  {
+   "title": "Neviditelný voják",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Henry \"Fitz\" Fitzgerald strávil roky tiše mimo dosah, skrýval se před několika lidmi, o kterých něco ví. Když však mocná zahraniční korporace vtrhne do jeho rodného města, aby zabrala pozemky jeho sousedů kvůli obrovskému výdělku, Fitz je nucen odhalit, kdo skutečně je: bývalý voják speciálních sil a vývojář pokročilých zbraní. Vyzbrojen experimentální technologií, smrtícími bojovými schopnostmi a neochvějným kodexem spravedlnosti, Fitz vede sólovou válku proti nepříteli, který ho nikdy neviděl přijít.",
+   "genres": [
+    "Akční",
+    "Thriller"
+   ],
+   "providers": [],
+   "rating": 7.6,
+   "length": "1 h 30 min"
+  },
+  {
+   "title": "Všichni fotři jsou lotři",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Pokračování úspěšné komediální série, jejíž hrdina Greg Jebal má permanentní problémy s tchánem. Teď se navíc přidaly potíže s potenciální snachou, která si s Gregem vůbec nerozumí. Zato s jeho tchánem vychází podezřele dobře.",
+   "genres": [
+    "Komedie",
+    "Romantický"
+   ],
+   "providers": [],
+   "rating": 6.8,
+   "length": "1 h 46 min",
+   "status": "V kinech"
   },
   {
    "title": "Ray Gunn",
@@ -198,6 +214,22 @@
    "status": "Na Netflix"
   },
   {
+   "title": "किंग",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/fpuW1P1myNIM4uRfyfgS8JEfLbi.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Život bezcitného nájemného vraha známého jako King nabere nečekaný směr, když se jeho cesty protnou s Mahek – mladou ženou, která touží po pomstě za brutální vyvraždění své rodiny. Zatímco se jí King ujímá a pomáhá jí v nebezpečném boji za spravedlnost, oba se ocitají vtaženi do násilného světa zločinu, pohřbených tajemství a vrtkavé věrnosti.",
+   "genres": [
+    "Akční",
+    "Thriller"
+   ],
+   "providers": [],
+   "length": "3 h 17 min",
+   "status": "V kinech"
+  },
+  {
    "title": "Vlkodlak",
    "year": "2026",
    "kind": "movie",
@@ -209,24 +241,9 @@
     "Horor"
    ],
    "providers": [],
+   "rating": 7.7,
    "length": "2 h 0 min",
    "status": "V kinech od 7. ledna"
-  },
-  {
-   "title": "Eşref Tek",
-   "year": "2026",
-   "kind": "tv",
-   "src": "https://image.tmdb.org/t/p/original/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Eşref Tek, který spolu se svým přítelem Kadirem uprchl před krvavým incidentem na Kypru, zakládá v Istanbulu tajné kasino s těmi nejvyššími sázkami. Jeho cílem je získat milion dolarů na koupi vzácného historického vozu – poslední připomínky jeho dětské lásky, Rüyi. Když se jeho cesty protnou se skupinou zvanou „Sirotci“ a do jeho života vstoupí Derin, dcera hazardního magnáta Tayfuna, která se do něj zamiluje, ocitá se Eşref uprostřed nelítostné války s temným istanbulským podsvětím.",
-   "genres": [
-    "Drama"
-   ],
-   "providers": [],
-   "rating": 9.0,
-   "length": "1 řada",
-   "status": "Nový díl 29. prosince"
   },
   {
    "title": "Jumanji: Velký útěk",
@@ -242,42 +259,128 @@
     "Fantasy"
    ],
    "providers": [],
-   "rating": 6.8,
+   "rating": 6.9,
    "length": "2 h 1 min",
    "status": "V kinech"
   },
   {
-   "title": "Všichni fotři jsou lotři",
+   "title": "Club Kid",
    "year": "2026",
    "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg",
+   "src": "https://image.tmdb.org/t/p/original/wHawyW3h0cN1l1QXqAuzMeaqJwI.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "Pokračování úspěšné komediální série, jejíž hrdina Greg Jebal má permanentní problémy s tchánem. Teď se navíc přidaly potíže s potenciální snachou, která si s Gregem vůbec nerozumí. Zato s jeho tchánem vychází podezřele dobře.",
+   "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
    "genres": [
-    "Komedie",
-    "Romantický"
+    "Drama",
+    "Komedie"
    ],
    "providers": [],
-   "rating": 6.9,
-   "length": "1 h 45 min",
-   "status": "V kinech"
+   "rating": 7.7,
+   "length": "2 h 2 min",
+   "status": "V kinech od 7. ledna"
   },
   {
-   "title": "किंग",
+   "title": "Wildwood: Tajemství zakázaného lesa",
    "year": "2026",
    "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/fpuW1P1myNIM4uRfyfgS8JEfLbi.jpg",
+   "src": "https://image.tmdb.org/t/p/original/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "Život bezcitného nájemného vraha známého jako King nabere nečekaný směr, když se jeho cesty protnou s Mahek – mladou ženou, která touží po pomstě za brutální vyvraždění své rodiny. Zatímco se jí King ujímá a pomáhá jí v nebezpečném boji za spravedlnost, oba se ocitají vtaženi do násilného světa zločinu, pohřbených tajemství a vrtkavé věrnosti.",
+   "overview": "Poté, co jejího malého bratra unese hejno vran, vydává se paličatá Prue za jeho záchranou do neprostupné divočiny kousek za Portlandem. Spolu s neohrabaným, ale odvážným spolužákem Curtisem proniká do tajemného světa strážných orlů, divokých válečníků a mytických bytostí. Malý Mac se stal součástí plánů zlověstné královny, která kuje plány na zničení celého lesa. Aby se jí Prue dokázala postavit a svého brášku zachránit, musí v sobě najít sílu, o které neměla ani tušení. Ve hře není jen jeden lidský život, ale i osud celé země.",
    "genres": [
-    "Akční",
+    "Animovaný",
+    "Fantasy",
+    "Dobrodružný"
+   ],
+   "providers": [],
+   "rating": 8.2,
+   "length": "2 h 12 min"
+  },
+  {
+   "title": "Resident Evil",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Kurýr Bryan se vydává doručit zásilku do Raccoon City – města, které se mezitím propadá do naprostého chaosu po úniku smrtícího viru. Jak se ulice zaplňují nakaženými a realita se mění v noční můru, Bryan je nucen bojovat o přežití, improvizovat s omezenými prostředky a čelit nejen hordám nemrtvých, ale i rozpadu společnosti kolem sebe. Izolovaný, bez pomoci a bez jasného vysvětlení toho, co se vlastně stalo, se postupně dostává hlouběji do centra katastrofy – a zjišťuje, že za nákazou stojí něco mnohem děsivějšího, než si dokázal představit.",
+   "genres": [
+    "Horor",
+    "Vědeckofantastický",
+    "Dobrodružný"
+   ],
+   "providers": [],
+   "rating": 7.5,
+   "length": "1 h 34 min"
+  },
+  {
+   "title": "Dexter: Vzkříšení",
+   "year": "2025",
+   "kind": "tv",
+   "src": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Dexter Morgan dostal druhou šanci. V New Yorku chce být konečně dobrým otcem. Jenže co když se syn potatí?",
+   "genres": [
+    "Krimi",
+    "Drama",
+    "Mysteriózní"
+   ],
+   "providers": [
+    "SkyShowtime",
+    "Sky Showtime Amazon Channel"
+   ],
+   "rating": 8.6,
+   "length": "2 řady",
+   "status": "Nový díl 3. ledna"
+  },
+  {
+   "title": "Posedlost",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Bear je mladý kluk, jehož láska ke kolegyni Nikki je stejně intenzivní jako jeho neschopnost pozvat ji na rande. Zoufalí lidé dělají zoufalé věci, a tak si Bear ve starožitnictví koupí pofidérní hračku, která mu podle návodu může splnit jedno přání. A to jakékoli. Mladík o tom svém nemusí dlouho přemýšlet. Chce, aby ho Nikki milovala. Výsledek se dostaví prakticky okamžitě. Nikki je do Beara zamilovaná. Až tak šíleně, že je to nebezpečné a Bearovi to začne překážet. Čím více mu to vadí, tím chladnější jsou jeho city vůči Nikki. Ale Nikki je do něj stále blázen. A jako blázen se pro všechnu tu milostnou nerovnováhu začíná i chovat. Mírně vyděšený Bear by rád své přání reklamoval, jenže majitel obchodu, ve kterém „nástroj na přání“ koupil, mu moc nepomůže – respektive mu dá radu, kterou nechtěl slyšet. Kouzlo přání může ukončit pouze smrt, nejlépe ta jeho.",
+   "genres": [
+    "Horor",
     "Thriller"
    ],
    "providers": [],
-   "length": "3 h 17 min",
-   "status": "V kinech"
+   "rating": 8.1,
+   "length": "1 h 49 min"
+  },
+  {
+   "title": "Eşref Tek",
+   "year": "2026",
+   "kind": "tv",
+   "src": "https://image.tmdb.org/t/p/original/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Eşref Tek, který spolu se svým přítelem Kadirem uprchl před krvavým incidentem na Kypru, zakládá v Istanbulu tajné kasino s těmi nejvyššími sázkami. Jeho cílem je získat milion dolarů na koupi vzácného historického vozu – poslední připomínky jeho dětské lásky, Rüyi. Když se jeho cesty protnou se skupinou zvanou „Sirotci“ a do jeho života vstoupí Derin, dcera hazardního magnáta Tayfuna, která se do něj zamiluje, ocitá se Eşref uprostřed nelítostné války s temným istanbulským podsvětím.",
+   "genres": [
+    "Drama"
+   ],
+   "providers": [],
+   "rating": 9.0,
+   "length": "1 řada",
+   "status": "Nový díl 5. ledna"
+  },
+  {
+   "title": "Uvidíš všechno",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/rrbbzCyS45yooXpUGJatfptlHYI.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Třicet čtyři dní předtím, než má nastoupit do vězení, pozve notoricky známá zakladatelka společnosti Theranos Elizabeth Holmes skeptický filmový štáb, aby zaznamenal každý její krok. To, co začíná jako intimní portrét, se promění v ohromující tříletou cestu.",
+   "genres": [
+    "Dokumentární"
+   ],
+   "providers": [],
+   "rating": 8.2,
+   "length": "2 h 55 min"
   },
   {
    "title": "Signál",
@@ -301,110 +404,100 @@
    "status": "Na Amazon Prime Video"
   },
   {
-   "title": "Club Kid",
+   "title": "Spasitel",
    "year": "2026",
    "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/wHawyW3h0cN1l1QXqAuzMeaqJwI.jpg",
+   "src": "https://image.tmdb.org/t/p/original/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+   "overview": "Učitel přírodopisu Ryland Grace se probudí na vesmírné lodi vzdálené světelné roky od domova, aniž by si pamatoval, kdo je a jak se tam dostal. Když se mu paměť vrátí, začne odhalovat svůj úkol: vyřešit záhadu tajemné látky, která způsobuje vyhasínání Slunce. Musí využít svých vědeckých znalostí a neortodoxních nápadů, aby zachránil vše na Zemi před zánikem… ale díky nečekanému přátelství na to možná nebude muset být sám.",
    "genres": [
-    "Drama",
+    "Vědeckofantastický",
+    "Dobrodružný",
     "Komedie"
    ],
-   "providers": [],
-   "rating": 7.8,
-   "length": "2 h 2 min",
-   "status": "V kinech od 7. ledna"
-  },
-  {
-   "title": "Dexter: Vzkříšení",
-   "year": "2025",
-   "kind": "tv",
-   "src": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Po probuzení z kómatu deset týdnů poté, co ho zasáhla do hrudníku kulka vypálená ze zbraně jeho vlastního syna, Dexter Morgan zjišťuje, že Harrison beze stopy zmizel. Dexter si uvědomuje závažnost toho, čím si musel projít jeho syn, vydává se do New Yorku, odhodlán ho najít a vše napravit. Toto usmíření však nebude tak jednoduché. Když dorazí Angel Batista z Miami Metro se svými otázkami, Dexter si uvědomí, že ho jeho minulost rychle dohání. Ve městě, které nikdy nespí, se otec a syn potýkají se svou vlastní temnotou a brzy se ocitají hlouběji, než si kdy dokázali představit. Ven ze toho všeho vede jen jedna jediná cesta – ta společná.",
-   "genres": [
-    "Krimi",
-    "Drama",
-    "Mysteriózní"
-   ],
    "providers": [
-    "SkyShowtime",
-    "Sky Showtime Amazon Channel"
+    "Amazon Prime Video"
    ],
    "rating": 8.6,
-   "length": "2 řady",
-   "status": "Nový díl 3. ledna"
+   "length": "2 h 37 min",
+   "status": "Na Amazon Prime Video"
   },
   {
-   "title": "Black Clover",
-   "year": "2017",
+   "title": "Druhá šance na greenu",
+   "year": "2025",
    "kind": "tv",
-   "src": "https://image.tmdb.org/t/p/original/xAf0vC9uRQCFWBHTlr3ruueXjlW.jpg",
+   "src": "https://image.tmdb.org/t/p/original/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "Asta a Yuno byli v dětství zanecháni ve stejném kostele a od té doby se stali téměř nerozlučnými kamarády. Když se poprvé začali seznamovat s magií, slíbili si, že budou proti sobě bojovat, aby zjistili, kdo z nich bude příští Král čarodějů. Postupem času se začnou projevovat první rozdíly mezi nimi: Zatímco nadaný Yuno patří mezi největší kouzelnické talenty svého věku, Asta naopak nikdy nebyl schopný cokoliv vykouzlit, a celou dobu věnuje zdokonalování po fyzické a silové stránce. Když oba dosáhli 15 let, Yuno obdržel výjimečný grimoár se čtyřlístkem, jenže Asta nedostal vůbec nic. Tou dobou nikdo, natož samotný Asta, netuší, jakou moc v sobě skrývá, a že se později stane majitelem černého grimoáru s vyrytým pětilístkem.",
+   "overview": "Pryce Cahill kdysi mířil mezi golfové legendy, jenže jeho kariéru zničil výlev vzteku na hřišti. Sotva se drží nad vodou, ale všechny naděje vloží do Santiho, talentovaného chlapce s obřím potenciálem.",
    "genres": [
-    "Animovaný",
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
+    "Komedie",
+    "Drama"
    ],
-   "providers": [],
-   "rating": 8.5,
+   "providers": [
+    "Apple TV",
+    "Canal+",
+    "Apple TV Amazon Channel"
+   ],
+   "rating": 7.4,
    "length": "2 řady",
-   "status": "Nový díl 2. ledna"
+   "status": "Na Apple TV"
   },
   {
-   "title": "GROTESQQQUE -グロテスク-",
+   "title": "Clayface",
    "year": "2026",
    "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/U7fU0Q0drwnBPzQwFHnQ8E0X0B.jpg",
+   "src": "https://image.tmdb.org/t/p/original/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "An alien and a civil servant search for friends, girls clash in a wild battle royal and a vampire roams a dead world in this three-part anime anthology.",
+   "overview": "Matt Hagen je mladý ambiciózní herec z Gothamu. Je talentovaný, charismatický a všichni mu předpovídají zářivou budoucnost. Jeho přerod na hollywoodskou hvězdu však skončí, když ho brutalita mafiánského bosse zanechá s děsivě znetvořeným obličejem. Zbožňovaný miláček davů se tak den ze dne stává opuštěným monstrem. V zoufalé snaze zachránit svou kariéru i ztracenou identitu se Matt odhodlá podstoupit nejmodernější, ale experimentální léčbu. Ta mu zázračně vrátí tvář, ale přináší mrazivou daň. Matt ztrácí kontrolu nad vlastním tělem i myslí a vydává se na ničivou cestu pohlcující pomsty, na které není v bezpečí ani on sám.",
    "genres": [
-    "Animovaný",
-    "Vědeckofantastický",
-    "Akční"
-   ],
-   "providers": [],
-   "length": "1 h 44 min"
-  },
-  {
-   "title": "Godzilla Minus Zero",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
-   "genres": [
-    "Vědeckofantastický",
     "Horor",
-    "Akční"
+    "Thriller",
+    "Vědeckofantastický"
    ],
    "providers": [],
-   "rating": 7.6,
-   "length": "2 h 15 min"
+   "rating": 7.7,
+   "length": "1 h 49 min"
   },
   {
-   "title": "Wildwood: Tajemství zakázaného lesa",
+   "title": "Primetime",
    "year": "2026",
    "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+   "src": "https://image.tmdb.org/t/p/original/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "Poté, co jejího malého bratra unese hejno vran, vydává se paličatá Prue za jeho záchranou do neprostupné divočiny kousek za Portlandem. Spolu s neohrabaným, ale odvážným spolužákem Curtisem proniká do tajemného světa strážných orlů, divokých válečníků a mytických bytostí. Malý Mac se stal součástí plánů zlověstné královny, která kuje plány na zničení celého lesa. Aby se jí Prue dokázala postavit a svého brášku zachránit, musí v sobě najít sílu, o které neměla ani tušení. Ve hře není jen jeden lidský život, ale i osud celé země.",
+   "overview": "V roce 2006 se moderátor pořadu „To Catch a Predator“ Chris Hansen vydává na cestu, která má zapsat do televizních dějin. Když se však riskantní operace smrtelně zvrtne, jeho navenek dokonalý sen o slávě se promění v noční můru ve znamení předváděné spravedlnosti.",
    "genres": [
-    "Animovaný",
-    "Fantasy",
-    "Dobrodružný"
+    "Thriller",
+    "Drama",
+    "Krimi"
    ],
    "providers": [],
-   "rating": 8.2,
-   "length": "2 h 12 min"
+   "rating": 6.6,
+   "length": "1 h 49 min",
+   "status": "V kinech"
+  },
+  {
+   "title": "Ve jménu jiného",
+   "year": "2026",
+   "kind": "movie",
+   "src": "https://image.tmdb.org/t/p/original/9qAQeiTQo8EwG7kVEZEtzThUKw9.jpg",
+   "width": 3840,
+   "height": 2160,
+   "overview": "Štědrý den ráno. Na policejní stanici vejde muž a přizná se k několika vraždám. Proč se ale přišel udat právě teď a co tím ve skutečnosti sleduje? Jeho nečekané doznání brzy otevře další, zdánlivě uzavřený případ, který popírá veškerou logiku.",
+   "genres": [
+    "Mysteriózní",
+    "Thriller",
+    "Krimi"
+   ],
+   "providers": [
+    "Netflix"
+   ],
+   "rating": 7.8,
+   "length": "2 h 6 min",
+   "status": "Na Netflix"
   },
   {
    "title": "Kocour v klobouku",
@@ -424,111 +517,20 @@
    "length": "1 h 47 min"
   },
   {
-   "title": "Posedlost",
+   "title": "Černá koule",
    "year": "2026",
    "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+   "src": "https://image.tmdb.org/t/p/original/xceDhTL3Swle7k7Z8f6cXOpHEVT.jpg",
    "width": 3840,
    "height": 2160,
-   "overview": "Bear je mladý kluk, jehož láska ke kolegyni Nikki je stejně intenzivní jako jeho neschopnost pozvat ji na rande. Zoufalí lidé dělají zoufalé věci, a tak si Bear ve starožitnictví koupí pofidérní hračku, která mu podle návodu může splnit jedno přání. A to jakékoli. Mladík o tom svém nemusí dlouho přemýšlet. Chce, aby ho Nikki milovala. Výsledek se dostaví prakticky okamžitě. Nikki je do Beara zamilovaná. Až tak šíleně, že je to nebezpečné a Bearovi to začne překážet. Čím více mu to vadí, tím chladnější jsou jeho city vůči Nikki. Ale Nikki je do něj stále blázen. A jako blázen se pro všechnu tu milostnou nerovnováhu začíná i chovat. Mírně vyděšený Bear by rád své přání reklamoval, jenže majitel obchodu, ve kterém „nástroj na přání“ koupil, mu moc nepomůže – respektive mu dá radu, kterou nechtěl slyšet. Kouzlo přání může ukončit pouze smrt, nejlépe ta jeho.",
+   "overview": "Co znamená být gayem v různých historických érách? Film vypráví příběh Sebastiana, Rafaela a Alberta, tří gayů, jejichž životy jsou napříč třemi epochami (1932, 1937 a 2017) propojeny neviditelnou nití sexuality, touhy i bolesti. Příběh je volně inspirován stejnojmenným nedokončeným dílem básníka Federica Garcíi Lorcy.",
    "genres": [
-    "Horor",
-    "Thriller"
+    "Drama",
+    "Válečný"
    ],
    "providers": [],
-   "rating": 8.1,
-   "length": "1 h 49 min"
-  },
-  {
-   "title": "Resident Evil",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Kurýr Bryan se vydává doručit zásilku do Raccoon City – města, které se mezitím propadá do naprostého chaosu po úniku smrtícího viru. Jak se ulice zaplňují nakaženými a realita se mění v noční můru, Bryan je nucen bojovat o přežití, improvizovat s omezenými prostředky a čelit nejen hordám nemrtvých, ale i rozpadu společnosti kolem sebe. Izolovaný, bez pomoci a bez jasného vysvětlení toho, co se vlastně stalo, se postupně dostává hlouběji do centra katastrofy – a zjišťuje, že za nákazou stojí něco mnohem děsivějšího, než si dokázal představit.",
-   "genres": [
-    "Horor",
-    "Vědeckofantastický",
-    "Dobrodružný"
-   ],
-   "providers": [],
-   "rating": 7.5,
-   "length": "1 h 34 min"
-  },
-  {
-   "title": "Hope",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/3KvGTuNX47Pdqlg9ossua2TFKrZ.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "V odlehlé jihokorejské vesnici Hope Harbor dojde k sérii záhadných a násilných incidentů, které místní připisují neznámému tvorovi. Policejní náčelník Bum-seok a policistka Sung-ae se vydávají zjistit, co se skutečně stalo. Mezitím se do nedalekého lesa vypraví skupina lovců v čele se Sung-kim, aby záhadnou bytost vypátrali. Brzy se však z lovců stává kořist. Nic není takové, jak se na první pohled zdá, a to, co lidé považují za skutečnost, může být pouhým klamem. Z neznalosti a strachu se rodí nedůvěra, která postupně přerůstá v konflikt mezi lidmi. Události se začnou vymykat kontrole a zdánlivě izolovaný incident nabývá rozměrů katastrofy, jejíž důsledky mohou být až kosmické.",
-   "genres": [
-    "Vědeckofantastický",
-    "Mysteriózní",
-    "Akční"
-   ],
-   "providers": [],
-   "rating": 7.1,
-   "length": "2 h 45 min"
-  },
-  {
-   "title": "12 12 12",
-   "year": "2026",
-   "kind": "tv",
-   "src": "https://image.tmdb.org/t/p/original/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Loupež se plánuje 12 měsíců, probíhá 12 hodin a zloděje, kterého nechytí do 12 dní, už nechytí nikdy. Ve třech strhujících časových rovinách se střetávají agent FBI a lupič z povolání a po celé Evropě rozehrávají smrtící hru na kočku a myš.",
-   "genres": [
-    "Action & Adventure",
-    "Krimi",
-    "Drama"
-   ],
-   "providers": [
-    "Apple TV",
-    "Apple TV Amazon Channel"
-   ],
-   "rating": 6.3,
-   "length": "1 řada",
-   "status": "Na Apple TV"
-  },
-  {
-   "title": "Pomsta",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/9yYJleNiTZYsdFkHh9pV1EK3DhO.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Detektivní agentura vedená ženami pomáhá lidem, kteří obviňují své partnery z nevěry.",
-   "genres": [
-    "Komedie",
-    "Thriller",
-    "Krimi"
-   ],
-   "providers": [
-    "Netflix"
-   ],
-   "length": "1 h 36 min",
-   "status": "Na Netflix"
-  },
-  {
-   "title": "Clayface",
-   "year": "2026",
-   "kind": "movie",
-   "src": "https://image.tmdb.org/t/p/original/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-   "width": 3840,
-   "height": 2160,
-   "overview": "Matt Hagen je mladý ambiciózní herec z Gothamu. Je talentovaný, charismatický a všichni mu předpovídají zářivou budoucnost. Jeho přerod na hollywoodskou hvězdu však skončí, když ho brutalita mafiánského bosse zanechá s děsivě znetvořeným obličejem. Zbožňovaný miláček davů se tak den ze dne stává opuštěným monstrem. V zoufalé snaze zachránit svou kariéru i ztracenou identitu se Matt odhodlá podstoupit nejmodernější, ale experimentální léčbu. Ta mu zázračně vrátí tvář, ale přináší mrazivou daň. Matt ztrácí kontrolu nad vlastním tělem i myslí a vydává se na ničivou cestu pohlcující pomsty, na které není v bezpečí ani on sám.",
-   "genres": [
-    "Horor",
-    "Thriller",
-    "Vědeckofantastický"
-   ],
-   "providers": [],
-   "rating": 7.7,
-   "length": "1 h 49 min"
+   "rating": 7.8,
+   "length": "2 h 39 min"
   }
  ]
 }
